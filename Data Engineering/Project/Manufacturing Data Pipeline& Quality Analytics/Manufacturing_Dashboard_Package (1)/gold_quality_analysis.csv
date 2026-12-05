@@ -1,0 +1,66 @@
+product_id,product_name,product_category,defect_type,inspection_result,total_inspected_units,total_defective_units,total_good_units,total_inspections,defect_rate_percentage
+P001,Industrial Pump,Mechanical,Material Defect,Pass,5933,80,5853,10,1.35
+P004,Hydraulic Valve,Mechanical,Dimensional Defect,Pass,4475,43,4432,8,0.96
+P005,Motor Housing,Metal Components,Assembly Defect,Review,15878,684,15194,24,4.31
+P005,Motor Housing,Metal Components,Surface Defect,Review,9665,357,9308,15,3.69
+P004,Hydraulic Valve,Mechanical,Material Defect,Pass,5204,53,5151,10,1.02
+P006,Sensor Module,Electrical,Material Defect,Pass,7982,95,7887,13,1.19
+P003,Steel Bracket,Metal Components,Electrical Defect,Review,19237,731,18506,29,3.8
+P002,Control Panel,Electrical,Material Defect,Review,14231,521,13710,25,3.66
+P003,Steel Bracket,Metal Components,Dimensional Defect,Review,16929,671,16258,26,3.96
+P001,Industrial Pump,Mechanical,Surface Defect,Pass,4424,58,4366,8,1.31
+P003,Steel Bracket,Metal Components,No Defect,Pass,504,0,504,1,0.0
+P006,Sensor Module,Electrical,Dimensional Defect,Pass,12689,137,12552,20,1.08
+P002,Control Panel,Electrical,Electrical Defect,Pass,7157,72,7085,12,1.01
+P002,Control Panel,Electrical,Dimensional Defect,Review,14578,573,14005,22,3.93
+P006,Sensor Module,Electrical,Surface Defect,Pass,5502,50,5452,9,0.91
+P006,Sensor Module,Electrical,No Defect,Pass,451,0,451,1,0.0
+P006,Sensor Module,Electrical,Electrical Defect,Pass,7931,89,7842,14,1.12
+P004,Hydraulic Valve,Mechanical,Assembly Defect,Review,13581,487,13094,20,3.59
+P003,Steel Bracket,Metal Components,Electrical Defect,Pass,3376,29,3347,6,0.86
+P001,Industrial Pump,Mechanical,No Defect,Pass,502,0,502,1,0.0
+P003,Steel Bracket,Metal Components,Surface Defect,Review,12734,493,12241,21,3.87
+P002,Control Panel,Electrical,Assembly Defect,Pass,4900,65,4835,8,1.33
+P005,Motor Housing,Metal Components,Material Defect,Review,9306,362,8944,16,3.89
+P005,Motor Housing,Metal Components,No Defect,Pass,962,0,962,2,0.0
+P004,Hydraulic Valve,Mechanical,Surface Defect,Review,5143,180,4963,8,3.5
+P003,Steel Bracket,Metal Components,Dimensional Defect,Pass,5270,68,5202,9,1.29
+P006,Sensor Module,Electrical,Surface Defect,Review,12438,465,11973,18,3.74
+P002,Control Panel,Electrical,Dimensional Defect,Pass,8858,133,8725,14,1.5
+P002,Control Panel,Electrical,Material Defect,Pass,9066,86,8980,13,0.95
+P001,Industrial Pump,Mechanical,Surface Defect,Review,15338,492,14846,24,3.21
+P004,Hydraulic Valve,Mechanical,Electrical Defect,Review,13203,486,12717,23,3.68
+P006,Sensor Module,Electrical,Material Defect,Review,14214,532,13682,22,3.74
+P003,Steel Bracket,Metal Components,Material Defect,Pass,5126,62,5064,7,1.21
+P005,Motor Housing,Metal Components,Dimensional Defect,Pass,9545,93,9452,14,0.97
+P002,Control Panel,Electrical,No Defect,Pass,594,0,594,1,0.0
+P002,Control Panel,Electrical,Electrical Defect,Review,12166,462,11704,21,3.8
+P003,Steel Bracket,Metal Components,Assembly Defect,Review,13312,473,12839,23,3.55
+P001,Industrial Pump,Mechanical,Assembly Defect,Pass,4017,34,3983,6,0.85
+P001,Industrial Pump,Mechanical,Assembly Defect,Review,10985,431,10554,18,3.92
+P003,Steel Bracket,Metal Components,Material Defect,Review,12835,527,12308,21,4.11
+P005,Motor Housing,Metal Components,Dimensional Defect,Review,14259,539,13720,22,3.78
+P005,Motor Housing,Metal Components,Electrical Defect,Pass,5836,64,5772,9,1.1
+P004,Hydraulic Valve,Mechanical,Surface Defect,Pass,5443,44,5399,8,0.81
+P006,Sensor Module,Electrical,Dimensional Defect,Review,15212,519,14693,25,3.41
+P004,Hydraulic Valve,Mechanical,Electrical Defect,Pass,7893,94,7799,11,1.19
+P002,Control Panel,Electrical,Surface Defect,Pass,8428,76,8352,13,0.9
+P005,Motor Housing,Metal Components,Material Defect,Pass,4682,51,4631,7,1.09
+P005,Motor Housing,Metal Components,Electrical Defect,Review,19206,735,18471,28,3.83
+P001,Industrial Pump,Mechanical,Material Defect,Review,13532,506,13026,22,3.74
+P002,Control Panel,Electrical,Surface Defect,Review,14574,553,14021,23,3.79
+P004,Hydraulic Valve,Mechanical,Assembly Defect,Pass,6021,85,5936,10,1.41
+P001,Industrial Pump,Mechanical,Electrical Defect,Pass,6443,98,6345,10,1.52
+P001,Industrial Pump,Mechanical,Electrical Defect,Review,14727,601,14126,24,4.08
+P003,Steel Bracket,Metal Components,Assembly Defect,Pass,3642,39,3603,6,1.07
+P004,Hydraulic Valve,Mechanical,Material Defect,Review,16527,655,15872,26,3.96
+P005,Motor Housing,Metal Components,Surface Defect,Pass,11331,128,11203,19,1.13
+P006,Sensor Module,Electrical,Assembly Defect,Review,20529,804,19725,32,3.92
+P001,Industrial Pump,Mechanical,Dimensional Defect,Review,15926,614,15312,24,3.86
+P006,Sensor Module,Electrical,Electrical Defect,Review,17066,638,16428,27,3.74
+P001,Industrial Pump,Mechanical,Dimensional Defect,Pass,6206,68,6138,10,1.1
+P004,Hydraulic Valve,Mechanical,Dimensional Defect,Review,19057,657,18400,30,3.45
+P003,Steel Bracket,Metal Components,Surface Defect,Pass,5339,60,5279,9,1.12
+P002,Control Panel,Electrical,Assembly Defect,Review,16600,623,15977,26,3.75
+P006,Sensor Module,Electrical,Assembly Defect,Pass,6747,84,6663,9,1.24
+P005,Motor Housing,Metal Components,Assembly Defect,Pass,4458,65,4393,7,1.46

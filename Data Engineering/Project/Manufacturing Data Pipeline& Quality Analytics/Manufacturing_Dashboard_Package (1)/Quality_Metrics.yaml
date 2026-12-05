@@ -1,0 +1,27 @@
+version: '1.1'
+source: manufacturing.manufacturing_schema.gold_quality_analysis
+dimensions:
+- name: Product
+  expr: product_name
+- name: Product Category
+  expr: product_category
+- name: Defect Type
+  expr: defect_type
+- name: Inspection Result
+  expr: inspection_result
+measures:
+- name: Total Inspected Units
+  expr: SUM(total_inspected_units)
+- name: Total Defective Units
+  expr: SUM(total_defective_units)
+- name: Total Good Units
+  expr: SUM(total_good_units)
+- name: Total Inspections
+  expr: SUM(total_inspections)
+- name: Defect Rate %
+  expr: MEASURE(`Total Defective Units`) / MEASURE(`Total Inspected Units`)
+  format:
+    type: percentage
+    decimalPlaces:
+      type: exact
+      places: 2.0

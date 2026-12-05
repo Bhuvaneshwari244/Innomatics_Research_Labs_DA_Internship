@@ -1,0 +1,732 @@
+production_date,factory_id,factory_name,product_id,product_name,product_category,total_units_produced,total_ideal_units,total_run_minutes,total_downtime_minutes,total_planned_minutes,total_production_runs,output_vs_ideal_percentage
+2026-03-06,F01,Pune Plant,P001,Industrial Pump,Mechanical,1365,1723,907.0,23.0,930.0,2,79.22
+2026-01-28,F02,Nashik Plant,P002,Control Panel,Electrical,3045,3484,1679.0,61.0,1740.0,4,87.4
+2026-02-04,F02,Nashik Plant,P002,Control Panel,Electrical,910,1160,870.0,30.0,900.0,2,78.45
+2026-03-21,F02,Nashik Plant,P006,Sensor Module,Electrical,541,608,456.0,24.0,480.0,1,88.98
+2026-02-13,F02,Nashik Plant,P002,Control Panel,Electrical,1479,1667,802.0,38.0,840.0,2,88.72
+2026-03-04,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,504,622,415.0,35.0,450.0,1,81.03
+2026-01-06,F01,Pune Plant,P005,Motor Housing,Metal Components,1528,1850,1233.0,27.0,1260.0,3,82.59
+2026-02-23,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,608,808,404.0,16.0,420.0,1,75.25
+2026-02-01,F01,Pune Plant,P006,Sensor Module,Electrical,849,933,400.0,20.0,420.0,1,91.0
+2026-01-10,F01,Pune Plant,P006,Sensor Module,Electrical,612,711,474.0,6.0,480.0,1,86.08
+2026-01-17,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,953,1031,442.0,8.0,450.0,1,92.43
+2026-02-19,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,534,560,420.0,30.0,450.0,1,95.36
+2026-03-14,F01,Pune Plant,P005,Motor Housing,Metal Components,523,588,392.0,28.0,420.0,1,88.95
+2026-03-07,F03,Aurangabad Plant,P006,Sensor Module,Electrical,508,583,437.0,13.0,450.0,1,87.14
+2026-02-20,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,770,864,471.0,9.0,480.0,1,89.12
+2026-03-26,F01,Pune Plant,P005,Motor Housing,Metal Components,548,711,474.0,6.0,480.0,1,77.07
+2026-01-14,F03,Aurangabad Plant,P006,Sensor Module,Electrical,1701,1873,1349.0,61.0,1410.0,3,90.82
+2026-03-21,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,1154,1355,810.0,30.0,840.0,2,85.17
+2026-03-31,F01,Pune Plant,P002,Control Panel,Electrical,1945,2111,1407.0,33.0,1440.0,3,92.14
+2026-03-23,F02,Nashik Plant,P001,Industrial Pump,Mechanical,705,726,396.0,24.0,420.0,1,97.11
+2026-03-12,F02,Nashik Plant,P003,Steel Bracket,Metal Components,586,569,427.0,23.0,450.0,1,102.99
+2026-02-21,F02,Nashik Plant,P002,Control Panel,Electrical,487,617,463.0,17.0,480.0,1,78.93
+2026-01-04,F01,Pune Plant,P003,Steel Bracket,Metal Components,538,576,432.0,18.0,450.0,1,93.4
+2026-02-16,F01,Pune Plant,P006,Sensor Module,Electrical,431,592,395.0,25.0,420.0,1,72.8
+2026-01-24,F02,Nashik Plant,P006,Sensor Module,Electrical,920,940,403.0,17.0,420.0,1,97.87
+2026-03-25,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,1353,1578,848.0,22.0,870.0,2,85.74
+2026-03-08,F03,Aurangabad Plant,P002,Control Panel,Electrical,1247,1395,834.0,36.0,870.0,2,89.39
+2026-02-21,F02,Nashik Plant,P005,Motor Housing,Metal Components,514,557,418.0,2.0,420.0,1,92.28
+2026-01-31,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,490,584,438.0,42.0,480.0,1,83.9
+2026-01-22,F02,Nashik Plant,P003,Steel Bracket,Metal Components,863,1052,451.0,29.0,480.0,1,82.03
+2026-01-04,F01,Pune Plant,P001,Industrial Pump,Mechanical,813,961,412.0,8.0,420.0,1,84.6
+2026-01-24,F01,Pune Plant,P005,Motor Housing,Metal Components,1509,1664,869.0,31.0,900.0,2,90.69
+2026-02-22,F03,Aurangabad Plant,P006,Sensor Module,Electrical,1248,1406,852.0,18.0,870.0,2,88.76
+2026-02-25,F02,Nashik Plant,P001,Industrial Pump,Mechanical,560,631,473.0,7.0,480.0,1,88.75
+2026-01-28,F01,Pune Plant,P006,Sensor Module,Electrical,460,612,408.0,12.0,420.0,1,75.16
+2026-01-18,F03,Aurangabad Plant,P006,Sensor Module,Electrical,1076,1214,858.0,42.0,900.0,2,88.63
+2026-01-06,F01,Pune Plant,P006,Sensor Module,Electrical,1024,1143,857.0,73.0,930.0,2,89.59
+2026-03-06,F01,Pune Plant,P005,Motor Housing,Metal Components,2016,2121,909.0,21.0,930.0,2,95.05
+2026-02-08,F01,Pune Plant,P002,Control Panel,Electrical,647,708,472.0,8.0,480.0,1,91.38
+2026-01-15,F02,Nashik Plant,P005,Motor Housing,Metal Components,545,619,464.0,16.0,480.0,1,88.05
+2026-01-05,F02,Nashik Plant,P006,Sensor Module,Electrical,1424,1717,930.0,30.0,960.0,2,82.94
+2026-01-19,F02,Nashik Plant,P006,Sensor Module,Electrical,497,540,405.0,15.0,420.0,1,92.04
+2026-03-29,F01,Pune Plant,P001,Industrial Pump,Mechanical,1530,1763,915.0,45.0,960.0,2,86.78
+2026-01-15,F03,Aurangabad Plant,P006,Sensor Module,Electrical,482,533,400.0,20.0,420.0,1,90.43
+2026-02-24,F02,Nashik Plant,P001,Industrial Pump,Mechanical,475,616,462.0,18.0,480.0,1,77.11
+2026-03-11,F01,Pune Plant,P005,Motor Housing,Metal Components,477,584,389.0,31.0,420.0,1,81.68
+2026-03-15,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,492,500,375.0,45.0,420.0,1,98.4
+2026-02-14,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,590,587,440.0,40.0,480.0,1,100.51
+2026-02-23,F03,Aurangabad Plant,P006,Sensor Module,Electrical,1034,1191,893.0,7.0,900.0,2,86.82
+2026-03-27,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,496,572,429.0,21.0,450.0,1,86.71
+2026-03-01,F03,Aurangabad Plant,P006,Sensor Module,Electrical,448,537,358.0,62.0,420.0,1,83.43
+2026-03-02,F02,Nashik Plant,P001,Industrial Pump,Mechanical,1058,1252,787.0,53.0,840.0,2,84.5
+2026-01-05,F02,Nashik Plant,P001,Industrial Pump,Mechanical,1026,1082,812.0,58.0,870.0,2,94.82
+2026-03-25,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,615,699,466.0,14.0,480.0,1,87.98
+2026-01-12,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,456,577,433.0,17.0,450.0,1,79.03
+2026-01-27,F02,Nashik Plant,P001,Industrial Pump,Mechanical,1455,1762,1322.0,28.0,1350.0,3,82.58
+2026-02-09,F03,Aurangabad Plant,P006,Sensor Module,Electrical,411,533,400.0,20.0,420.0,1,77.11
+2026-01-20,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,483,545,409.0,11.0,420.0,1,88.62
+2026-03-12,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,571,624,468.0,12.0,480.0,1,91.51
+2026-03-24,F02,Nashik Plant,P002,Control Panel,Electrical,437,537,403.0,17.0,420.0,1,81.38
+2026-03-30,F02,Nashik Plant,P003,Steel Bracket,Metal Components,1541,1805,874.0,26.0,900.0,2,85.37
+2026-03-29,F02,Nashik Plant,P006,Sensor Module,Electrical,778,961,412.0,8.0,420.0,1,80.96
+2026-02-14,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,773,928,464.0,16.0,480.0,1,83.3
+2026-03-17,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,436,516,387.0,33.0,420.0,1,84.5
+2026-02-24,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,476,584,438.0,12.0,450.0,1,81.51
+2026-01-02,F01,Pune Plant,P001,Industrial Pump,Mechanical,869,966,414.0,6.0,420.0,1,89.96
+2026-01-29,F02,Nashik Plant,P003,Steel Bracket,Metal Components,1674,1873,898.0,32.0,930.0,2,89.38
+2026-02-07,F01,Pune Plant,P001,Industrial Pump,Mechanical,595,597,398.0,22.0,420.0,1,99.66
+2026-01-02,F01,Pune Plant,P003,Steel Bracket,Metal Components,567,621,414.0,36.0,450.0,1,91.3
+2026-01-29,F01,Pune Plant,P002,Control Panel,Electrical,1733,1961,1307.0,43.0,1350.0,3,88.37
+2026-03-06,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,561,620,465.0,15.0,480.0,1,90.48
+2026-03-04,F01,Pune Plant,P006,Sensor Module,Electrical,631,687,458.0,22.0,480.0,1,91.85
+2026-01-15,F01,Pune Plant,P002,Control Panel,Electrical,1496,1607,861.0,39.0,900.0,2,93.09
+2026-01-30,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,492,553,415.0,5.0,420.0,1,88.97
+2026-02-18,F03,Aurangabad Plant,P002,Control Panel,Electrical,399,496,372.0,48.0,420.0,1,80.44
+2026-03-28,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,466,493,370.0,50.0,420.0,1,94.52
+2026-01-05,F01,Pune Plant,P005,Motor Housing,Metal Components,912,1043,447.0,3.0,450.0,1,87.44
+2026-03-01,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,1013,1179,884.0,46.0,930.0,2,85.92
+2026-02-05,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,574,610,407.0,13.0,420.0,1,94.1
+2026-01-22,F01,Pune Plant,P001,Industrial Pump,Mechanical,898,1029,441.0,9.0,450.0,1,87.27
+2026-02-10,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,1120,1336,890.0,40.0,930.0,2,83.83
+2026-01-16,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,981,1080,463.0,17.0,480.0,1,90.83
+2026-02-13,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,719,894,447.0,3.0,450.0,1,80.43
+2026-01-12,F03,Aurangabad Plant,P002,Control Panel,Electrical,1023,1196,846.0,54.0,900.0,2,85.54
+2026-02-14,F01,Pune Plant,P005,Motor Housing,Metal Components,2589,3010,1290.0,120.0,1410.0,3,86.01
+2026-03-03,F02,Nashik Plant,P001,Industrial Pump,Mechanical,428,544,408.0,12.0,420.0,1,78.68
+2026-02-15,F01,Pune Plant,P006,Sensor Module,Electrical,665,669,446.0,4.0,450.0,1,99.4
+2026-01-07,F02,Nashik Plant,P006,Sensor Module,Electrical,958,1090,467.0,13.0,480.0,1,87.89
+2026-03-15,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,553,668,445.0,5.0,450.0,1,82.78
+2026-01-12,F01,Pune Plant,P001,Industrial Pump,Mechanical,472,588,392.0,28.0,420.0,1,80.27
+2026-01-26,F03,Aurangabad Plant,P006,Sensor Module,Electrical,489,589,442.0,8.0,450.0,1,83.02
+2026-03-23,F01,Pune Plant,P001,Industrial Pump,Mechanical,1240,1544,838.0,92.0,930.0,2,80.31
+2026-01-17,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,407,500,375.0,45.0,420.0,1,81.4
+2026-03-21,F01,Pune Plant,P001,Industrial Pump,Mechanical,543,571,428.0,22.0,450.0,1,95.1
+2026-03-11,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,678,832,416.0,34.0,450.0,1,81.49
+2026-03-02,F02,Nashik Plant,P002,Control Panel,Electrical,486,537,403.0,17.0,420.0,1,90.5
+2026-03-22,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,1248,1495,848.0,22.0,870.0,2,83.48
+2026-02-23,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,739,922,461.0,19.0,480.0,1,80.15
+2026-03-05,F03,Aurangabad Plant,P002,Control Panel,Electrical,605,640,427.0,23.0,450.0,1,94.53
+2026-03-29,F01,Pune Plant,P006,Sensor Module,Electrical,758,978,419.0,31.0,450.0,1,77.51
+2026-01-13,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,978,1128,846.0,24.0,870.0,2,86.7
+2026-03-26,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,1687,1928,1338.0,42.0,1380.0,3,87.5
+2026-02-08,F01,Pune Plant,P006,Sensor Module,Electrical,3321,3591,1707.0,33.0,1740.0,4,92.48
+2026-02-07,F01,Pune Plant,P003,Steel Bracket,Metal Components,1100,1213,857.0,43.0,900.0,2,90.68
+2026-02-18,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,1123,1212,808.0,62.0,870.0,2,92.66
+2026-03-02,F02,Nashik Plant,P003,Steel Bracket,Metal Components,912,1027,440.0,10.0,450.0,1,88.8
+2026-02-12,F02,Nashik Plant,P001,Industrial Pump,Mechanical,458,540,405.0,15.0,420.0,1,84.81
+2026-02-14,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,830,864,471.0,9.0,480.0,1,96.06
+2026-01-21,F03,Aurangabad Plant,P006,Sensor Module,Electrical,834,918,459.0,21.0,480.0,1,90.85
+2026-02-21,F02,Nashik Plant,P006,Sensor Module,Electrical,667,849,463.0,17.0,480.0,1,78.56
+2026-03-16,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,572,567,378.0,42.0,420.0,1,100.88
+2026-03-16,F01,Pune Plant,P005,Motor Housing,Metal Components,1135,1101,472.0,8.0,480.0,1,103.09
+2026-01-16,F01,Pune Plant,P005,Motor Housing,Metal Components,560,635,476.0,4.0,480.0,1,88.19
+2026-01-19,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,455,509,382.0,38.0,420.0,1,89.39
+2026-01-15,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,1333,1566,900.0,30.0,930.0,2,85.12
+2026-01-14,F01,Pune Plant,P005,Motor Housing,Metal Components,1778,2209,947.0,13.0,960.0,2,80.49
+2026-01-24,F02,Nashik Plant,P005,Motor Housing,Metal Components,446,581,436.0,14.0,450.0,1,76.76
+2026-01-22,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,536,664,443.0,7.0,450.0,1,80.72
+2026-02-15,F01,Pune Plant,P005,Motor Housing,Metal Components,981,1097,470.0,10.0,480.0,1,89.43
+2026-02-21,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,585,662,441.0,9.0,450.0,1,88.37
+2026-03-05,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,669,776,388.0,32.0,420.0,1,86.21
+2026-03-12,F01,Pune Plant,P001,Industrial Pump,Mechanical,854,966,414.0,6.0,420.0,1,88.41
+2026-03-08,F02,Nashik Plant,P003,Steel Bracket,Metal Components,431,552,414.0,6.0,420.0,1,78.08
+2026-03-19,F02,Nashik Plant,P003,Steel Bracket,Metal Components,449,539,404.0,16.0,420.0,1,83.3
+2026-01-30,F01,Pune Plant,P001,Industrial Pump,Mechanical,1280,1588,836.0,34.0,870.0,2,80.6
+2026-02-23,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,501,657,438.0,12.0,450.0,1,76.26
+2026-02-03,F03,Aurangabad Plant,P006,Sensor Module,Electrical,488,587,440.0,10.0,450.0,1,83.13
+2026-01-22,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,786,860,469.0,11.0,480.0,1,91.4
+2026-02-03,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,1057,1167,823.0,17.0,840.0,2,90.57
+2026-02-09,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,471,524,393.0,27.0,420.0,1,89.89
+2026-01-31,F01,Pune Plant,P001,Industrial Pump,Mechanical,793,1017,436.0,14.0,450.0,1,77.97
+2026-01-17,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,524,620,465.0,15.0,480.0,1,84.52
+2026-02-16,F03,Aurangabad Plant,P002,Control Panel,Electrical,546,619,464.0,16.0,480.0,1,88.21
+2026-01-22,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,443,552,414.0,6.0,420.0,1,80.25
+2026-03-10,F02,Nashik Plant,P001,Industrial Pump,Mechanical,686,750,409.0,11.0,420.0,1,91.47
+2026-03-03,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,805,804,402.0,18.0,420.0,1,100.12
+2026-02-03,F02,Nashik Plant,P005,Motor Housing,Metal Components,987,1055,452.0,28.0,480.0,1,93.55
+2026-02-10,F01,Pune Plant,P001,Industrial Pump,Mechanical,427,529,397.0,23.0,420.0,1,80.72
+2026-03-12,F01,Pune Plant,P006,Sensor Module,Electrical,495,556,417.0,3.0,420.0,1,89.03
+2026-01-18,F02,Nashik Plant,P003,Steel Bracket,Metal Components,902,1087,815.0,85.0,900.0,2,82.98
+2026-01-31,F03,Aurangabad Plant,P002,Control Panel,Electrical,652,822,411.0,9.0,420.0,1,79.32
+2026-01-19,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,1662,1706,853.0,47.0,900.0,2,97.42
+2026-03-08,F02,Nashik Plant,P002,Control Panel,Electrical,2128,2418,1318.0,32.0,1350.0,3,88.01
+2026-01-28,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,915,1024,439.0,11.0,450.0,1,89.36
+2026-03-14,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,1429,1636,935.0,25.0,960.0,2,87.35
+2026-03-12,F02,Nashik Plant,P002,Control Panel,Electrical,483,537,403.0,17.0,420.0,1,89.94
+2026-01-12,F02,Nashik Plant,P006,Sensor Module,Electrical,1297,1545,852.0,18.0,870.0,2,83.95
+2026-02-06,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,1454,1542,872.0,28.0,900.0,2,94.29
+2026-02-19,F01,Pune Plant,P002,Control Panel,Electrical,2357,2578,1259.0,61.0,1320.0,3,91.43
+2026-03-11,F02,Nashik Plant,P006,Sensor Module,Electrical,979,1111,476.0,4.0,480.0,1,88.12
+2026-01-10,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,1187,1215,855.0,45.0,900.0,2,97.7
+2026-02-24,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,463,552,414.0,6.0,420.0,1,83.88
+2026-01-03,F01,Pune Plant,P006,Sensor Module,Electrical,1057,1209,806.0,34.0,840.0,2,87.43
+2026-01-18,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,652,681,454.0,26.0,480.0,1,95.74
+2026-01-23,F02,Nashik Plant,P005,Motor Housing,Metal Components,619,766,418.0,32.0,450.0,1,80.81
+2026-03-06,F02,Nashik Plant,P006,Sensor Module,Electrical,1033,1242,932.0,28.0,960.0,2,83.17
+2026-03-22,F03,Aurangabad Plant,P002,Control Panel,Electrical,1046,1156,867.0,33.0,900.0,2,90.48
+2026-01-06,F02,Nashik Plant,P002,Control Panel,Electrical,483,568,426.0,24.0,450.0,1,85.04
+2026-03-06,F01,Pune Plant,P002,Control Panel,Electrical,545,612,459.0,21.0,480.0,1,89.05
+2026-03-03,F02,Nashik Plant,P002,Control Panel,Electrical,866,1031,442.0,8.0,450.0,1,84.0
+2026-02-28,F01,Pune Plant,P005,Motor Housing,Metal Components,810,1010,433.0,17.0,450.0,1,80.2
+2026-03-09,F03,Aurangabad Plant,P006,Sensor Module,Electrical,1511,1762,1272.0,78.0,1350.0,3,85.75
+2026-01-15,F02,Nashik Plant,P002,Control Panel,Electrical,844,943,404.0,16.0,420.0,1,89.5
+2026-03-21,F01,Pune Plant,P006,Sensor Module,Electrical,505,620,465.0,15.0,480.0,1,81.45
+2026-01-28,F01,Pune Plant,P003,Steel Bracket,Metal Components,563,612,408.0,12.0,420.0,1,91.99
+2026-03-17,F02,Nashik Plant,P006,Sensor Module,Electrical,511,561,421.0,29.0,450.0,1,91.09
+2026-02-10,F02,Nashik Plant,P006,Sensor Module,Electrical,1972,2159,1174.0,86.0,1260.0,3,91.34
+2026-03-28,F01,Pune Plant,P001,Industrial Pump,Mechanical,936,1008,432.0,18.0,450.0,1,92.86
+2026-01-17,F03,Aurangabad Plant,P002,Control Panel,Electrical,709,820,410.0,70.0,480.0,1,86.46
+2026-02-28,F03,Aurangabad Plant,P006,Sensor Module,Electrical,578,636,477.0,3.0,480.0,1,90.88
+2026-03-31,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,1382,1534,847.0,23.0,870.0,2,90.09
+2026-02-09,F02,Nashik Plant,P002,Control Panel,Electrical,578,637,478.0,2.0,480.0,1,90.74
+2026-02-27,F01,Pune Plant,P005,Motor Housing,Metal Components,1496,1623,854.0,16.0,870.0,2,92.17
+2026-03-03,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,448,551,413.0,7.0,420.0,1,81.31
+2026-01-28,F02,Nashik Plant,P005,Motor Housing,Metal Components,582,579,434.0,16.0,450.0,1,100.52
+2026-03-21,F01,Pune Plant,P002,Control Panel,Electrical,919,1010,433.0,17.0,450.0,1,90.99
+2026-02-02,F01,Pune Plant,P005,Motor Housing,Metal Components,646,696,464.0,16.0,480.0,1,92.82
+2026-03-20,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,1037,1031,442.0,8.0,450.0,1,100.58
+2026-02-13,F02,Nashik Plant,P001,Industrial Pump,Mechanical,544,629,472.0,8.0,480.0,1,86.49
+2026-03-01,F03,Aurangabad Plant,P002,Control Panel,Electrical,1116,1312,928.0,32.0,960.0,2,85.06
+2026-03-28,F02,Nashik Plant,P002,Control Panel,Electrical,515,627,470.0,10.0,480.0,1,82.14
+2026-03-16,F02,Nashik Plant,P005,Motor Housing,Metal Components,911,1085,465.0,15.0,480.0,1,83.96
+2026-03-01,F01,Pune Plant,P006,Sensor Module,Electrical,849,1085,465.0,15.0,480.0,1,78.25
+2026-01-25,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,668,818,409.0,11.0,420.0,1,81.66
+2026-01-15,F01,Pune Plant,P001,Industrial Pump,Mechanical,1135,1208,806.0,64.0,870.0,2,93.96
+2026-02-10,F02,Nashik Plant,P002,Control Panel,Electrical,517,523,392.0,28.0,420.0,1,98.85
+2026-01-31,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,620,710,387.0,33.0,420.0,1,87.32
+2026-02-13,F01,Pune Plant,P001,Industrial Pump,Mechanical,640,810,347.0,73.0,420.0,1,79.01
+2026-01-19,F02,Nashik Plant,P002,Control Panel,Electrical,592,639,479.0,1.0,480.0,1,92.64
+2026-02-03,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,1367,1464,869.0,31.0,900.0,2,93.37
+2026-01-08,F03,Aurangabad Plant,P002,Control Panel,Electrical,513,549,412.0,8.0,420.0,1,93.44
+2026-01-30,F02,Nashik Plant,P003,Steel Bracket,Metal Components,1397,1475,798.0,42.0,840.0,2,94.71
+2026-02-24,F01,Pune Plant,P002,Control Panel,Electrical,833,1094,469.0,11.0,480.0,1,76.14
+2026-03-01,F01,Pune Plant,P002,Control Panel,Electrical,1078,1113,477.0,3.0,480.0,1,96.86
+2026-02-06,F02,Nashik Plant,P006,Sensor Module,Electrical,3000,3359,1719.0,51.0,1770.0,4,89.31
+2026-03-17,F02,Nashik Plant,P005,Motor Housing,Metal Components,1375,1621,878.0,52.0,930.0,2,84.82
+2026-02-04,F01,Pune Plant,P003,Steel Bracket,Metal Components,1579,1790,1236.0,54.0,1290.0,3,88.21
+2026-02-20,F02,Nashik Plant,P006,Sensor Module,Electrical,473,508,381.0,39.0,420.0,1,93.11
+2026-02-12,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,505,527,395.0,25.0,420.0,1,95.83
+2026-01-13,F01,Pune Plant,P002,Control Panel,Electrical,1940,2123,1293.0,57.0,1350.0,3,91.38
+2026-01-02,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,991,1208,856.0,44.0,900.0,2,82.04
+2026-02-27,F01,Pune Plant,P006,Sensor Module,Electrical,756,968,415.0,5.0,420.0,1,78.1
+2026-01-02,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,1591,1824,1308.0,72.0,1380.0,3,87.23
+2026-01-06,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,671,786,393.0,27.0,420.0,1,85.37
+2026-03-15,F02,Nashik Plant,P002,Control Panel,Electrical,517,625,469.0,11.0,480.0,1,82.72
+2026-02-09,F02,Nashik Plant,P003,Steel Bracket,Metal Components,772,926,397.0,23.0,420.0,1,83.37
+2026-03-05,F01,Pune Plant,P005,Motor Housing,Metal Components,945,994,426.0,24.0,450.0,1,95.07
+2026-02-27,F02,Nashik Plant,P003,Steel Bracket,Metal Components,731,752,410.0,10.0,420.0,1,97.21
+2026-01-27,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,1620,1769,1279.0,71.0,1350.0,3,91.58
+2026-02-18,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,707,896,448.0,2.0,450.0,1,78.91
+2026-02-06,F01,Pune Plant,P003,Steel Bracket,Metal Components,1709,1932,1288.0,62.0,1350.0,3,88.46
+2026-01-22,F01,Pune Plant,P002,Control Panel,Electrical,774,959,411.0,39.0,450.0,1,80.71
+2026-02-25,F01,Pune Plant,P001,Industrial Pump,Mechanical,858,1013,434.0,16.0,450.0,1,84.7
+2026-02-10,F02,Nashik Plant,P003,Steel Bracket,Metal Components,1020,1087,466.0,14.0,480.0,1,93.84
+2026-01-24,F01,Pune Plant,P001,Industrial Pump,Mechanical,1304,1582,825.0,15.0,840.0,2,82.43
+2026-03-23,F01,Pune Plant,P005,Motor Housing,Metal Components,595,717,478.0,2.0,480.0,1,82.98
+2026-01-05,F03,Aurangabad Plant,P002,Control Panel,Electrical,778,870,435.0,15.0,450.0,1,89.43
+2026-03-18,F02,Nashik Plant,P005,Motor Housing,Metal Components,856,1087,466.0,14.0,480.0,1,78.75
+2026-02-08,F02,Nashik Plant,P002,Control Panel,Electrical,624,823,449.0,31.0,480.0,1,75.82
+2026-01-15,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,1053,1104,473.0,7.0,480.0,1,95.38
+2026-01-05,F01,Pune Plant,P002,Control Panel,Electrical,1192,1288,859.0,41.0,900.0,2,92.55
+2026-03-16,F02,Nashik Plant,P001,Industrial Pump,Mechanical,512,543,407.0,13.0,420.0,1,94.29
+2026-03-17,F01,Pune Plant,P002,Control Panel,Electrical,512,551,413.0,7.0,420.0,1,92.92
+2026-03-01,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,569,572,429.0,51.0,480.0,1,99.48
+2026-02-19,F02,Nashik Plant,P005,Motor Housing,Metal Components,692,757,413.0,7.0,420.0,1,91.41
+2026-02-09,F03,Aurangabad Plant,P002,Control Panel,Electrical,1409,1520,902.0,28.0,930.0,2,92.7
+2026-03-26,F02,Nashik Plant,P005,Motor Housing,Metal Components,1001,1117,838.0,32.0,870.0,2,89.62
+2026-01-17,F01,Pune Plant,P006,Sensor Module,Electrical,451,579,434.0,16.0,450.0,1,77.89
+2026-03-08,F01,Pune Plant,P003,Steel Bracket,Metal Components,543,579,386.0,34.0,420.0,1,93.78
+2026-02-18,F01,Pune Plant,P006,Sensor Module,Electrical,571,573,430.0,20.0,450.0,1,99.65
+2026-01-05,F02,Nashik Plant,P005,Motor Housing,Metal Components,1805,2196,941.0,19.0,960.0,2,82.19
+2026-03-18,F03,Aurangabad Plant,P002,Control Panel,Electrical,577,636,477.0,3.0,480.0,1,90.72
+2026-03-23,F02,Nashik Plant,P003,Steel Bracket,Metal Components,787,786,429.0,21.0,450.0,1,100.13
+2026-02-05,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,1031,1295,914.0,46.0,960.0,2,79.61
+2026-01-22,F02,Nashik Plant,P006,Sensor Module,Electrical,808,1020,437.0,13.0,450.0,1,79.22
+2026-01-06,F02,Nashik Plant,P006,Sensor Module,Electrical,563,552,414.0,6.0,420.0,1,101.99
+2026-02-06,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,817,864,432.0,18.0,450.0,1,94.56
+2026-02-17,F02,Nashik Plant,P006,Sensor Module,Electrical,943,980,420.0,30.0,450.0,1,96.22
+2026-02-02,F01,Pune Plant,P001,Industrial Pump,Mechanical,998,1118,479.0,1.0,480.0,1,89.27
+2026-02-22,F02,Nashik Plant,P002,Control Panel,Electrical,706,840,458.0,22.0,480.0,1,84.05
+2026-02-22,F02,Nashik Plant,P006,Sensor Module,Electrical,938,964,413.0,7.0,420.0,1,97.3
+2026-01-01,F02,Nashik Plant,P003,Steel Bracket,Metal Components,546,631,473.0,7.0,480.0,1,86.53
+2026-02-14,F02,Nashik Plant,P006,Sensor Module,Electrical,1942,2296,1250.0,70.0,1320.0,3,84.58
+2026-01-21,F01,Pune Plant,P002,Control Panel,Electrical,468,634,423.0,27.0,450.0,1,73.82
+2026-01-18,F01,Pune Plant,P006,Sensor Module,Electrical,868,1108,475.0,5.0,480.0,1,78.34
+2026-03-24,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,545,564,423.0,27.0,450.0,1,96.63
+2026-03-15,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,1307,1541,872.0,28.0,900.0,2,84.82
+2026-01-24,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,458,624,468.0,12.0,480.0,1,73.4
+2026-01-31,F02,Nashik Plant,P002,Control Panel,Electrical,521,629,472.0,8.0,480.0,1,82.83
+2026-01-14,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,1392,1410,940.0,20.0,960.0,2,98.72
+2026-03-21,F03,Aurangabad Plant,P006,Sensor Module,Electrical,1779,2109,1323.0,27.0,1350.0,3,84.35
+2026-02-02,F03,Aurangabad Plant,P006,Sensor Module,Electrical,656,714,476.0,4.0,480.0,1,91.88
+2026-01-12,F02,Nashik Plant,P003,Steel Bracket,Metal Components,747,744,406.0,14.0,420.0,1,100.4
+2026-01-23,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,1878,2309,1301.0,19.0,1320.0,3,81.33
+2026-02-12,F02,Nashik Plant,P002,Control Panel,Electrical,960,1078,462.0,18.0,480.0,1,89.05
+2026-03-28,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,1330,1486,849.0,51.0,900.0,2,89.5
+2026-01-08,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,1885,2105,1262.0,58.0,1320.0,3,89.55
+2026-03-09,F02,Nashik Plant,P005,Motor Housing,Metal Components,493,555,416.0,4.0,420.0,1,88.83
+2026-02-07,F03,Aurangabad Plant,P002,Control Panel,Electrical,629,698,465.0,15.0,480.0,1,90.11
+2026-03-27,F02,Nashik Plant,P002,Control Panel,Electrical,1587,1741,827.0,73.0,900.0,2,91.15
+2026-03-19,F01,Pune Plant,P002,Control Panel,Electrical,551,621,414.0,6.0,420.0,1,88.73
+2026-03-18,F01,Pune Plant,P003,Steel Bracket,Metal Components,932,989,424.0,56.0,480.0,1,94.24
+2026-02-12,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,1167,1259,889.0,41.0,930.0,2,92.69
+2026-02-24,F02,Nashik Plant,P003,Steel Bracket,Metal Components,1155,1219,914.0,16.0,930.0,2,94.75
+2026-01-24,F01,Pune Plant,P006,Sensor Module,Electrical,582,588,392.0,28.0,420.0,1,98.98
+2026-02-04,F01,Pune Plant,P005,Motor Housing,Metal Components,810,940,403.0,17.0,420.0,1,86.17
+2026-02-20,F03,Aurangabad Plant,P002,Control Panel,Electrical,1064,1203,902.0,58.0,960.0,2,88.45
+2026-03-30,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,569,712,475.0,5.0,480.0,1,79.92
+2026-01-11,F02,Nashik Plant,P005,Motor Housing,Metal Components,886,936,401.0,19.0,420.0,1,94.66
+2026-01-03,F01,Pune Plant,P005,Motor Housing,Metal Components,572,604,453.0,27.0,480.0,1,94.7
+2026-02-05,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,828,824,412.0,8.0,420.0,1,100.49
+2026-01-25,F01,Pune Plant,P002,Control Panel,Electrical,1408,1581,813.0,57.0,870.0,2,89.06
+2026-01-31,F03,Aurangabad Plant,P006,Sensor Module,Electrical,737,854,427.0,23.0,450.0,1,86.3
+2026-02-12,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,997,1036,444.0,36.0,480.0,1,96.24
+2026-02-13,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,469,581,436.0,14.0,450.0,1,80.72
+2026-02-22,F02,Nashik Plant,P001,Industrial Pump,Mechanical,1273,1461,917.0,13.0,930.0,2,87.13
+2026-02-07,F01,Pune Plant,P005,Motor Housing,Metal Components,659,716,477.0,3.0,480.0,1,92.04
+2026-02-01,F02,Nashik Plant,P002,Control Panel,Electrical,2447,2858,1320.0,30.0,1350.0,3,85.62
+2026-03-21,F03,Aurangabad Plant,P002,Control Panel,Electrical,1185,1359,811.0,29.0,840.0,2,87.2
+2026-03-01,F02,Nashik Plant,P006,Sensor Module,Electrical,1161,1257,800.0,70.0,870.0,2,92.36
+2026-03-27,F01,Pune Plant,P002,Control Panel,Electrical,910,1017,436.0,14.0,450.0,1,89.48
+2026-02-11,F01,Pune Plant,P002,Control Panel,Electrical,1203,1266,844.0,26.0,870.0,2,95.02
+2026-02-17,F03,Aurangabad Plant,P006,Sensor Module,Electrical,728,840,420.0,30.0,450.0,1,86.67
+2026-03-15,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,1199,1433,907.0,23.0,930.0,2,83.67
+2026-03-30,F02,Nashik Plant,P001,Industrial Pump,Mechanical,755,754,411.0,9.0,420.0,1,100.13
+2026-01-12,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,405,521,391.0,29.0,420.0,1,77.74
+2026-03-06,F03,Aurangabad Plant,P006,Sensor Module,Electrical,1006,1211,855.0,75.0,930.0,2,83.07
+2026-03-10,F02,Nashik Plant,P002,Control Panel,Electrical,1562,1671,921.0,9.0,930.0,2,93.48
+2026-02-20,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,1335,1576,865.0,35.0,900.0,2,84.71
+2026-02-20,F02,Nashik Plant,P001,Industrial Pump,Mechanical,466,552,414.0,6.0,420.0,1,84.42
+2026-01-08,F01,Pune Plant,P002,Control Panel,Electrical,534,626,417.0,3.0,420.0,1,85.3
+2026-01-21,F02,Nashik Plant,P001,Industrial Pump,Mechanical,548,698,381.0,69.0,450.0,1,78.51
+2026-01-26,F01,Pune Plant,P002,Control Panel,Electrical,907,959,411.0,9.0,420.0,1,94.58
+2026-01-05,F02,Nashik Plant,P003,Steel Bracket,Metal Components,1521,1819,880.0,20.0,900.0,2,83.62
+2026-02-07,F02,Nashik Plant,P005,Motor Housing,Metal Components,746,876,478.0,2.0,480.0,1,85.16
+2026-03-02,F03,Aurangabad Plant,P002,Control Panel,Electrical,561,585,439.0,41.0,480.0,1,95.9
+2026-03-06,F02,Nashik Plant,P005,Motor Housing,Metal Components,2175,2330,1390.0,50.0,1440.0,3,93.35
+2026-03-11,F03,Aurangabad Plant,P006,Sensor Module,Electrical,456,537,403.0,17.0,420.0,1,84.92
+2026-01-30,F01,Pune Plant,P005,Motor Housing,Metal Components,535,652,435.0,15.0,450.0,1,82.06
+2026-01-11,F02,Nashik Plant,P003,Steel Bracket,Metal Components,1018,1167,875.0,25.0,900.0,2,87.23
+2026-01-09,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,583,587,440.0,10.0,450.0,1,99.32
+2026-02-11,F03,Aurangabad Plant,P002,Control Panel,Electrical,872,1061,796.0,44.0,840.0,2,82.19
+2026-03-20,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,615,675,450.0,30.0,480.0,1,91.11
+2026-02-08,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,410,545,409.0,11.0,420.0,1,75.23
+2026-03-04,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,889,1026,769.0,71.0,840.0,2,86.65
+2026-02-13,F01,Pune Plant,P005,Motor Housing,Metal Components,1219,1345,897.0,33.0,930.0,2,90.63
+2026-03-02,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,1092,1164,873.0,57.0,930.0,2,93.81
+2026-02-26,F02,Nashik Plant,P002,Control Panel,Electrical,463,515,386.0,34.0,420.0,1,89.9
+2026-02-12,F01,Pune Plant,P003,Steel Bracket,Metal Components,2202,2350,1326.0,84.0,1410.0,3,93.7
+2026-01-11,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,964,1085,465.0,15.0,480.0,1,88.85
+2026-02-21,F01,Pune Plant,P002,Control Panel,Electrical,459,631,473.0,7.0,480.0,1,72.74
+2026-03-22,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,1489,1625,929.0,31.0,960.0,2,91.63
+2026-01-14,F02,Nashik Plant,P005,Motor Housing,Metal Components,936,1024,439.0,41.0,480.0,1,91.41
+2026-01-05,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,647,711,474.0,6.0,480.0,1,91.0
+2026-02-03,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,1162,1286,815.0,25.0,840.0,2,90.36
+2026-02-06,F02,Nashik Plant,P003,Steel Bracket,Metal Components,977,980,420.0,0.0,420.0,1,99.69
+2026-01-23,F01,Pune Plant,P006,Sensor Module,Electrical,499,548,411.0,39.0,450.0,1,91.06
+2026-02-02,F02,Nashik Plant,P002,Control Panel,Electrical,691,781,426.0,24.0,450.0,1,88.48
+2026-03-13,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,608,631,473.0,7.0,480.0,1,96.35
+2026-02-28,F02,Nashik Plant,P001,Industrial Pump,Mechanical,967,1027,440.0,10.0,450.0,1,94.16
+2026-03-12,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,721,704,469.0,11.0,480.0,1,102.41
+2026-01-11,F03,Aurangabad Plant,P002,Control Panel,Electrical,695,866,433.0,17.0,450.0,1,80.25
+2026-03-30,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,494,584,438.0,12.0,450.0,1,84.59
+2026-02-22,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,1300,1408,839.0,31.0,870.0,2,92.33
+2026-02-01,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,452,607,455.0,25.0,480.0,1,74.46
+2026-02-19,F02,Nashik Plant,P006,Sensor Module,Electrical,1812,2055,1376.0,34.0,1410.0,3,88.18
+2026-03-24,F02,Nashik Plant,P006,Sensor Module,Electrical,988,992,425.0,55.0,480.0,1,99.6
+2026-03-18,F02,Nashik Plant,P002,Control Panel,Electrical,983,1097,823.0,17.0,840.0,2,89.61
+2026-03-29,F02,Nashik Plant,P005,Motor Housing,Metal Components,443,604,453.0,27.0,480.0,1,73.34
+2026-03-09,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,1295,1513,866.0,34.0,900.0,2,85.59
+2026-01-16,F01,Pune Plant,P002,Control Panel,Electrical,977,1163,824.0,76.0,900.0,2,84.01
+2026-03-14,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,448,559,419.0,31.0,450.0,1,80.14
+2026-03-25,F02,Nashik Plant,P003,Steel Bracket,Metal Components,1229,1415,896.0,34.0,930.0,2,86.86
+2026-03-10,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,540,567,378.0,42.0,420.0,1,95.24
+2026-01-14,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,425,535,401.0,19.0,420.0,1,79.44
+2026-03-31,F03,Aurangabad Plant,P006,Sensor Module,Electrical,595,599,449.0,31.0,480.0,1,99.33
+2026-01-28,F01,Pune Plant,P002,Control Panel,Electrical,620,662,441.0,9.0,450.0,1,93.66
+2026-01-12,F03,Aurangabad Plant,P006,Sensor Module,Electrical,621,629,472.0,8.0,480.0,1,98.73
+2026-01-01,F02,Nashik Plant,P002,Control Panel,Electrical,422,537,403.0,47.0,450.0,1,78.58
+2026-02-27,F03,Aurangabad Plant,P002,Control Panel,Electrical,508,623,467.0,13.0,480.0,1,81.54
+2026-02-20,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,568,664,443.0,37.0,480.0,1,85.54
+2026-01-07,F02,Nashik Plant,P003,Steel Bracket,Metal Components,575,605,454.0,26.0,480.0,1,95.04
+2026-01-13,F02,Nashik Plant,P006,Sensor Module,Electrical,1707,1951,936.0,24.0,960.0,2,87.49
+2026-01-12,F01,Pune Plant,P005,Motor Housing,Metal Components,1158,1296,864.0,36.0,900.0,2,89.35
+2026-03-21,F01,Pune Plant,P005,Motor Housing,Metal Components,1068,1286,858.0,42.0,900.0,2,83.05
+2026-03-07,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,492,573,430.0,20.0,450.0,1,85.86
+2026-03-30,F01,Pune Plant,P001,Industrial Pump,Mechanical,793,992,425.0,25.0,450.0,1,79.94
+2026-03-27,F02,Nashik Plant,P005,Motor Housing,Metal Components,865,929,398.0,22.0,420.0,1,93.11
+2026-01-17,F02,Nashik Plant,P006,Sensor Module,Electrical,574,599,449.0,1.0,450.0,1,95.83
+2026-01-25,F03,Aurangabad Plant,P006,Sensor Module,Electrical,1439,1566,886.0,14.0,900.0,2,91.89
+2026-03-28,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,684,706,471.0,9.0,480.0,1,96.88
+2026-01-24,F03,Aurangabad Plant,P002,Control Panel,Electrical,531,618,412.0,8.0,420.0,1,85.92
+2026-01-22,F02,Nashik Plant,P002,Control Panel,Electrical,963,1003,430.0,20.0,450.0,1,96.01
+2026-02-28,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,831,934,467.0,13.0,480.0,1,88.97
+2026-03-05,F01,Pune Plant,P002,Control Panel,Electrical,621,657,438.0,12.0,450.0,1,94.52
+2026-02-25,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,399,508,381.0,39.0,420.0,1,78.54
+2026-02-18,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,543,572,429.0,21.0,450.0,1,94.93
+2026-03-08,F02,Nashik Plant,P001,Industrial Pump,Mechanical,821,823,449.0,1.0,450.0,1,99.76
+2026-03-20,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,544,666,444.0,6.0,450.0,1,81.68
+2026-01-18,F02,Nashik Plant,P006,Sensor Module,Electrical,534,568,426.0,24.0,450.0,1,94.01
+2026-03-10,F01,Pune Plant,P001,Industrial Pump,Mechanical,663,672,448.0,32.0,480.0,1,98.66
+2026-01-16,F02,Nashik Plant,P001,Industrial Pump,Mechanical,617,617,463.0,17.0,480.0,1,100.0
+2026-02-04,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,480,545,409.0,11.0,420.0,1,88.07
+2026-02-01,F01,Pune Plant,P003,Steel Bracket,Metal Components,765,933,400.0,20.0,420.0,1,81.99
+2026-03-02,F02,Nashik Plant,P006,Sensor Module,Electrical,580,621,466.0,14.0,480.0,1,93.4
+2026-02-05,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,1591,1835,1224.0,96.0,1320.0,3,86.7
+2026-02-27,F02,Nashik Plant,P005,Motor Housing,Metal Components,613,810,442.0,8.0,450.0,1,75.68
+2026-03-20,F02,Nashik Plant,P002,Control Panel,Electrical,593,580,435.0,15.0,450.0,1,102.24
+2026-01-13,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,1541,1513,895.0,5.0,900.0,2,101.85
+2026-01-24,F03,Aurangabad Plant,P006,Sensor Module,Electrical,672,900,450.0,0.0,450.0,1,74.67
+2026-02-04,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,409,529,397.0,23.0,420.0,1,77.32
+2026-02-07,F01,Pune Plant,P002,Control Panel,Electrical,1073,1210,907.0,23.0,930.0,2,88.68
+2026-01-10,F01,Pune Plant,P003,Steel Bracket,Metal Components,1399,1484,784.0,56.0,840.0,2,94.27
+2026-03-08,F02,Nashik Plant,P005,Motor Housing,Metal Components,736,924,396.0,24.0,420.0,1,79.65
+2026-01-29,F03,Aurangabad Plant,P006,Sensor Module,Electrical,2187,2508,1254.0,66.0,1320.0,3,87.2
+2026-02-26,F02,Nashik Plant,P006,Sensor Module,Electrical,1287,1395,761.0,79.0,840.0,2,92.26
+2026-03-26,F02,Nashik Plant,P006,Sensor Module,Electrical,1023,1224,918.0,12.0,930.0,2,83.58
+2026-03-10,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,1342,1518,870.0,30.0,900.0,2,88.41
+2026-01-26,F01,Pune Plant,P003,Steel Bracket,Metal Components,546,632,421.0,29.0,450.0,1,86.39
+2026-02-10,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,1903,2246,1218.0,42.0,1260.0,3,84.73
+2026-01-20,F01,Pune Plant,P002,Control Panel,Electrical,600,666,444.0,6.0,450.0,1,90.09
+2026-01-19,F02,Nashik Plant,P003,Steel Bracket,Metal Components,563,544,408.0,12.0,420.0,1,103.49
+2026-01-22,F03,Aurangabad Plant,P002,Control Panel,Electrical,1145,1460,730.0,140.0,870.0,2,78.42
+2026-01-20,F03,Aurangabad Plant,P002,Control Panel,Electrical,976,1067,800.0,40.0,840.0,2,91.47
+2026-03-30,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,593,628,419.0,1.0,420.0,1,94.43
+2026-01-04,F02,Nashik Plant,P001,Industrial Pump,Mechanical,801,836,456.0,24.0,480.0,1,95.81
+2026-02-12,F03,Aurangabad Plant,P006,Sensor Module,Electrical,1053,1265,895.0,35.0,930.0,2,83.24
+2026-02-08,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,481,621,466.0,14.0,480.0,1,77.46
+2026-03-15,F03,Aurangabad Plant,P006,Sensor Module,Electrical,720,860,430.0,20.0,450.0,1,83.72
+2026-02-05,F02,Nashik Plant,P001,Industrial Pump,Mechanical,567,619,464.0,16.0,480.0,1,91.6
+2026-01-15,F01,Pune Plant,P006,Sensor Module,Electrical,472,540,405.0,15.0,420.0,1,87.41
+2026-03-13,F01,Pune Plant,P001,Industrial Pump,Mechanical,490,537,403.0,17.0,420.0,1,91.25
+2026-01-08,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,979,975,418.0,32.0,450.0,1,100.41
+2026-01-02,F01,Pune Plant,P005,Motor Housing,Metal Components,1013,1184,835.0,65.0,900.0,2,85.56
+2026-02-25,F02,Nashik Plant,P006,Sensor Module,Electrical,486,516,387.0,33.0,420.0,1,94.19
+2026-03-14,F02,Nashik Plant,P001,Industrial Pump,Mechanical,1067,1208,906.0,24.0,930.0,2,88.33
+2026-02-19,F03,Aurangabad Plant,P002,Control Panel,Electrical,610,778,389.0,31.0,420.0,1,78.41
+2026-01-11,F01,Pune Plant,P006,Sensor Module,Electrical,502,596,447.0,3.0,450.0,1,84.23
+2026-01-06,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,693,674,449.0,31.0,480.0,1,102.82
+2026-03-10,F02,Nashik Plant,P005,Motor Housing,Metal Components,905,936,401.0,19.0,420.0,1,96.69
+2026-01-12,F02,Nashik Plant,P002,Control Panel,Electrical,873,1099,471.0,9.0,480.0,1,79.44
+2026-01-03,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,496,609,406.0,14.0,420.0,1,81.44
+2026-01-28,F03,Aurangabad Plant,P006,Sensor Module,Electrical,1136,1202,902.0,28.0,930.0,2,94.51
+2026-01-09,F02,Nashik Plant,P006,Sensor Module,Electrical,1493,1621,892.0,38.0,930.0,2,92.1
+2026-01-09,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,499,536,402.0,18.0,420.0,1,93.1
+2026-01-15,F02,Nashik Plant,P001,Industrial Pump,Mechanical,577,617,463.0,17.0,480.0,1,93.52
+2026-03-11,F01,Pune Plant,P001,Industrial Pump,Mechanical,471,536,402.0,18.0,420.0,1,87.87
+2026-01-31,F02,Nashik Plant,P006,Sensor Module,Electrical,931,1010,433.0,17.0,450.0,1,92.18
+2026-03-17,F01,Pune Plant,P003,Steel Bracket,Metal Components,530,538,359.0,61.0,420.0,1,98.51
+2026-01-21,F02,Nashik Plant,P006,Sensor Module,Electrical,1411,1545,842.0,58.0,900.0,2,91.33
+2026-01-23,F01,Pune Plant,P005,Motor Housing,Metal Components,574,705,470.0,10.0,480.0,1,81.42
+2026-03-16,F03,Aurangabad Plant,P002,Control Panel,Electrical,1173,1420,842.0,28.0,870.0,2,82.61
+2026-02-27,F03,Aurangabad Plant,P006,Sensor Module,Electrical,492,627,418.0,2.0,420.0,1,78.47
+2026-01-20,F02,Nashik Plant,P006,Sensor Module,Electrical,500,553,415.0,5.0,420.0,1,90.42
+2026-03-11,F01,Pune Plant,P006,Sensor Module,Electrical,568,627,470.0,10.0,480.0,1,90.59
+2026-01-06,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,1326,1591,839.0,61.0,900.0,2,83.34
+2026-03-02,F01,Pune Plant,P005,Motor Housing,Metal Components,750,957,410.0,10.0,420.0,1,78.37
+2026-03-31,F03,Aurangabad Plant,P002,Control Panel,Electrical,714,832,416.0,4.0,420.0,1,85.82
+2026-02-23,F02,Nashik Plant,P003,Steel Bracket,Metal Components,871,1048,449.0,31.0,480.0,1,83.11
+2026-01-13,F02,Nashik Plant,P002,Control Panel,Electrical,570,591,443.0,7.0,450.0,1,96.45
+2026-03-30,F02,Nashik Plant,P006,Sensor Module,Electrical,561,715,390.0,30.0,420.0,1,78.46
+2026-03-05,F01,Pune Plant,P006,Sensor Module,Electrical,559,678,452.0,28.0,480.0,1,82.45
+2026-03-30,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,775,872,436.0,14.0,450.0,1,88.88
+2026-03-04,F02,Nashik Plant,P005,Motor Housing,Metal Components,708,849,463.0,17.0,480.0,1,83.39
+2026-01-19,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,429,519,389.0,31.0,420.0,1,82.66
+2026-02-18,F01,Pune Plant,P001,Industrial Pump,Mechanical,598,654,436.0,14.0,450.0,1,91.44
+2026-03-02,F01,Pune Plant,P002,Control Panel,Electrical,439,575,431.0,19.0,450.0,1,76.35
+2026-02-11,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,493,577,433.0,17.0,450.0,1,85.44
+2026-02-02,F01,Pune Plant,P003,Steel Bracket,Metal Components,536,609,406.0,14.0,420.0,1,88.01
+2026-03-29,F01,Pune Plant,P003,Steel Bracket,Metal Components,1056,1111,476.0,4.0,480.0,1,95.05
+2026-01-09,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,514,598,399.0,21.0,420.0,1,85.95
+2026-02-05,F03,Aurangabad Plant,P002,Control Panel,Electrical,879,944,472.0,8.0,480.0,1,93.11
+2026-03-21,F02,Nashik Plant,P003,Steel Bracket,Metal Components,412,551,413.0,7.0,420.0,1,74.77
+2026-03-04,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,705,785,428.0,22.0,450.0,1,89.81
+2026-03-26,F03,Aurangabad Plant,P006,Sensor Module,Electrical,553,635,476.0,4.0,480.0,1,87.09
+2026-03-08,F03,Aurangabad Plant,P006,Sensor Module,Electrical,458,620,413.0,7.0,420.0,1,73.87
+2026-01-14,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,1595,1765,844.0,56.0,900.0,2,90.37
+2026-02-24,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,1644,1841,880.0,50.0,930.0,2,89.3
+2026-01-10,F03,Aurangabad Plant,P006,Sensor Module,Electrical,789,942,471.0,9.0,480.0,1,83.76
+2026-02-09,F01,Pune Plant,P005,Motor Housing,Metal Components,466,501,376.0,44.0,420.0,1,93.01
+2026-01-28,F01,Pune Plant,P005,Motor Housing,Metal Components,526,606,404.0,16.0,420.0,1,86.8
+2026-02-21,F02,Nashik Plant,P003,Steel Bracket,Metal Components,770,865,472.0,8.0,480.0,1,89.02
+2026-02-15,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,581,593,445.0,5.0,450.0,1,97.98
+2026-01-21,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,428,523,392.0,28.0,420.0,1,81.84
+2026-01-04,F01,Pune Plant,P002,Control Panel,Electrical,504,616,411.0,9.0,420.0,1,81.82
+2026-02-06,F01,Pune Plant,P001,Industrial Pump,Mechanical,815,1034,443.0,37.0,480.0,1,78.82
+2026-02-19,F02,Nashik Plant,P001,Industrial Pump,Mechanical,680,812,443.0,7.0,450.0,1,83.74
+2026-01-07,F03,Aurangabad Plant,P002,Control Panel,Electrical,603,705,470.0,10.0,480.0,1,85.53
+2026-02-27,F02,Nashik Plant,P006,Sensor Module,Electrical,811,1001,429.0,21.0,450.0,1,81.02
+2026-02-26,F02,Nashik Plant,P003,Steel Bracket,Metal Components,945,1137,853.0,17.0,870.0,2,83.11
+2026-01-26,F01,Pune Plant,P006,Sensor Module,Electrical,1466,1731,892.0,38.0,930.0,2,84.69
+2026-02-17,F02,Nashik Plant,P005,Motor Housing,Metal Components,856,940,403.0,17.0,420.0,1,91.06
+2026-03-02,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,470,549,412.0,8.0,420.0,1,85.61
+2026-03-13,F03,Aurangabad Plant,P006,Sensor Module,Electrical,436,551,413.0,7.0,420.0,1,79.13
+2026-01-25,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,792,820,410.0,40.0,450.0,1,96.59
+2026-02-19,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,493,589,442.0,8.0,450.0,1,83.7
+2026-02-12,F01,Pune Plant,P005,Motor Housing,Metal Components,499,656,437.0,13.0,450.0,1,76.07
+2026-01-01,F02,Nashik Plant,P005,Motor Housing,Metal Components,530,535,401.0,19.0,420.0,1,99.07
+2026-01-29,F01,Pune Plant,P006,Sensor Module,Electrical,567,708,472.0,8.0,480.0,1,80.08
+2026-02-28,F02,Nashik Plant,P005,Motor Housing,Metal Components,529,549,412.0,8.0,420.0,1,96.36
+2026-01-01,F02,Nashik Plant,P006,Sensor Module,Electrical,827,1006,431.0,19.0,450.0,1,82.21
+2026-02-18,F01,Pune Plant,P002,Control Panel,Electrical,493,512,384.0,36.0,420.0,1,96.29
+2026-03-01,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,1856,2307,1288.0,62.0,1350.0,3,80.45
+2026-02-18,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,2206,2586,1772.0,58.0,1830.0,4,85.31
+2026-02-08,F02,Nashik Plant,P006,Sensor Module,Electrical,1345,1616,778.0,62.0,840.0,2,83.23
+2026-01-05,F01,Pune Plant,P003,Steel Bracket,Metal Components,1154,1298,865.0,35.0,900.0,2,88.91
+2026-01-21,F02,Nashik Plant,P005,Motor Housing,Metal Components,562,617,463.0,17.0,480.0,1,91.09
+2026-02-24,F03,Aurangabad Plant,P006,Sensor Module,Electrical,654,838,419.0,1.0,420.0,1,78.04
+2026-01-04,F02,Nashik Plant,P002,Control Panel,Electrical,1034,1175,881.0,49.0,930.0,2,88.0
+2026-02-05,F02,Nashik Plant,P006,Sensor Module,Electrical,507,636,477.0,3.0,480.0,1,79.72
+2026-01-10,F02,Nashik Plant,P002,Control Panel,Electrical,802,801,437.0,13.0,450.0,1,100.12
+2026-01-21,F01,Pune Plant,P005,Motor Housing,Metal Components,553,666,444.0,6.0,450.0,1,83.03
+2026-03-17,F03,Aurangabad Plant,P006,Sensor Module,Electrical,647,706,471.0,9.0,480.0,1,91.64
+2026-01-12,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,447,544,408.0,12.0,420.0,1,82.17
+2026-01-17,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,613,680,453.0,27.0,480.0,1,90.15
+2026-01-16,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,543,545,409.0,11.0,420.0,1,99.63
+2026-01-03,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,945,1064,456.0,24.0,480.0,1,88.82
+2026-03-30,F01,Pune Plant,P002,Control Panel,Electrical,492,596,397.0,23.0,420.0,1,82.55
+2026-03-22,F01,Pune Plant,P005,Motor Housing,Metal Components,1321,1611,839.0,31.0,870.0,2,82.0
+2026-03-06,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,673,688,459.0,21.0,480.0,1,97.82
+2026-02-15,F02,Nashik Plant,P005,Motor Housing,Metal Components,776,805,439.0,11.0,450.0,1,96.4
+2026-02-12,F01,Pune Plant,P006,Sensor Module,Electrical,1098,1311,927.0,3.0,930.0,2,83.75
+2026-01-06,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,498,579,434.0,16.0,450.0,1,86.01
+2026-01-30,F02,Nashik Plant,P001,Industrial Pump,Mechanical,698,792,432.0,18.0,450.0,1,88.13
+2026-01-06,F01,Pune Plant,P002,Control Panel,Electrical,1042,1299,915.0,15.0,930.0,2,80.22
+2026-03-15,F01,Pune Plant,P003,Steel Bracket,Metal Components,546,702,468.0,12.0,480.0,1,77.78
+2026-01-03,F03,Aurangabad Plant,P002,Control Panel,Electrical,507,624,416.0,34.0,450.0,1,81.25
+2026-01-01,F01,Pune Plant,P006,Sensor Module,Electrical,493,604,453.0,27.0,480.0,1,81.62
+2026-03-25,F02,Nashik Plant,P006,Sensor Module,Electrical,451,552,414.0,6.0,420.0,1,81.7
+2026-03-10,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,1265,1371,822.0,18.0,840.0,2,92.27
+2026-03-26,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,674,694,463.0,17.0,480.0,1,97.12
+2026-02-11,F02,Nashik Plant,P006,Sensor Module,Electrical,1108,1230,923.0,7.0,930.0,2,90.08
+2026-01-07,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,894,948,474.0,6.0,480.0,1,94.3
+2026-03-23,F02,Nashik Plant,P005,Motor Housing,Metal Components,1174,1276,806.0,34.0,840.0,2,92.01
+2026-02-23,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,697,884,442.0,8.0,450.0,1,78.85
+2026-02-25,F02,Nashik Plant,P005,Motor Housing,Metal Components,695,842,459.0,21.0,480.0,1,82.54
+2026-03-20,F01,Pune Plant,P003,Steel Bracket,Metal Components,639,636,477.0,3.0,480.0,1,100.47
+2026-01-31,F01,Pune Plant,P002,Control Panel,Electrical,456,597,448.0,2.0,450.0,1,76.38
+2026-02-17,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,813,872,436.0,14.0,450.0,1,93.23
+2026-01-10,F03,Aurangabad Plant,P002,Control Panel,Electrical,581,611,458.0,22.0,480.0,1,95.09
+2026-01-19,F01,Pune Plant,P005,Motor Housing,Metal Components,1078,1104,473.0,7.0,480.0,1,97.64
+2026-02-03,F03,Aurangabad Plant,P002,Control Panel,Electrical,635,681,454.0,26.0,480.0,1,93.25
+2026-03-13,F02,Nashik Plant,P006,Sensor Module,Electrical,709,763,416.0,34.0,450.0,1,92.92
+2026-02-07,F02,Nashik Plant,P001,Industrial Pump,Mechanical,469,571,428.0,22.0,450.0,1,82.14
+2026-01-03,F02,Nashik Plant,P003,Steel Bracket,Metal Components,469,535,401.0,19.0,420.0,1,87.66
+2026-03-10,F02,Nashik Plant,P006,Sensor Module,Electrical,670,735,401.0,19.0,420.0,1,91.16
+2026-02-26,F02,Nashik Plant,P005,Motor Housing,Metal Components,486,629,472.0,8.0,480.0,1,77.27
+2026-01-10,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,621,640,427.0,23.0,450.0,1,97.03
+2026-02-18,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,505,539,404.0,46.0,450.0,1,93.69
+2026-01-28,F02,Nashik Plant,P001,Industrial Pump,Mechanical,821,1020,437.0,13.0,450.0,1,80.49
+2026-02-09,F01,Pune Plant,P002,Control Panel,Electrical,714,696,464.0,16.0,480.0,1,102.59
+2026-03-20,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,2658,2962,1768.0,62.0,1830.0,4,89.74
+2026-01-21,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,554,611,458.0,22.0,480.0,1,90.67
+2026-02-28,F02,Nashik Plant,P006,Sensor Module,Electrical,1348,1505,818.0,22.0,840.0,2,89.57
+2026-03-24,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,1413,1665,852.0,48.0,900.0,2,84.86
+2026-02-27,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,1067,1117,789.0,51.0,840.0,2,95.52
+2026-03-22,F02,Nashik Plant,P005,Motor Housing,Metal Components,465,549,412.0,8.0,420.0,1,84.7
+2026-02-19,F01,Pune Plant,P003,Steel Bracket,Metal Components,535,642,428.0,22.0,450.0,1,83.33
+2026-03-14,F02,Nashik Plant,P005,Motor Housing,Metal Components,484,592,444.0,6.0,450.0,1,81.76
+2026-01-16,F01,Pune Plant,P006,Sensor Module,Electrical,1241,1356,904.0,26.0,930.0,2,91.52
+2026-02-17,F01,Pune Plant,P001,Industrial Pump,Mechanical,650,702,468.0,12.0,480.0,1,92.59
+2026-03-16,F01,Pune Plant,P001,Industrial Pump,Mechanical,846,943,404.0,16.0,420.0,1,89.71
+2026-03-26,F02,Nashik Plant,P002,Control Panel,Electrical,421,548,411.0,9.0,420.0,1,76.82
+2026-03-19,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,561,651,434.0,46.0,480.0,1,86.18
+2026-01-14,F01,Pune Plant,P006,Sensor Module,Electrical,637,698,465.0,15.0,480.0,1,91.26
+2026-03-24,F02,Nashik Plant,P003,Steel Bracket,Metal Components,483,521,391.0,29.0,420.0,1,92.71
+2026-03-18,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,1306,1524,881.0,49.0,930.0,2,85.7
+2026-02-03,F01,Pune Plant,P005,Motor Housing,Metal Components,537,598,399.0,21.0,420.0,1,89.8
+2026-03-12,F01,Pune Plant,P003,Steel Bracket,Metal Components,528,650,433.0,17.0,450.0,1,81.23
+2026-03-23,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,709,792,432.0,18.0,450.0,1,89.52
+2026-03-13,F03,Aurangabad Plant,P002,Control Panel,Electrical,597,623,467.0,13.0,480.0,1,95.83
+2026-03-14,F02,Nashik Plant,P006,Sensor Module,Electrical,554,595,446.0,4.0,450.0,1,93.11
+2026-02-27,F01,Pune Plant,P002,Control Panel,Electrical,587,639,479.0,1.0,480.0,1,91.86
+2026-02-19,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,836,948,474.0,6.0,480.0,1,88.19
+2026-02-11,F01,Pune Plant,P005,Motor Housing,Metal Components,1475,1661,859.0,11.0,870.0,2,88.8
+2026-01-26,F02,Nashik Plant,P001,Industrial Pump,Mechanical,1188,1249,799.0,71.0,870.0,2,95.12
+2026-01-15,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,858,938,402.0,18.0,420.0,1,91.47
+2026-03-22,F02,Nashik Plant,P001,Industrial Pump,Mechanical,1677,2105,902.0,28.0,930.0,2,79.67
+2026-02-19,F01,Pune Plant,P001,Industrial Pump,Mechanical,516,616,411.0,9.0,420.0,1,83.77
+2026-03-08,F01,Pune Plant,P005,Motor Housing,Metal Components,638,714,476.0,4.0,480.0,1,89.36
+2026-02-18,F01,Pune Plant,P003,Steel Bracket,Metal Components,504,606,404.0,16.0,420.0,1,83.17
+2026-02-11,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,605,702,468.0,12.0,480.0,1,86.18
+2026-01-16,F02,Nashik Plant,P005,Motor Housing,Metal Components,748,801,437.0,13.0,450.0,1,93.38
+2026-03-22,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,489,594,396.0,24.0,420.0,1,82.32
+2026-02-15,F01,Pune Plant,P002,Control Panel,Electrical,787,1059,454.0,26.0,480.0,1,74.32
+2026-03-03,F03,Aurangabad Plant,P006,Sensor Module,Electrical,553,638,425.0,25.0,450.0,1,86.68
+2026-03-12,F02,Nashik Plant,P001,Industrial Pump,Mechanical,422,537,403.0,47.0,450.0,1,78.58
+2026-02-20,F01,Pune Plant,P001,Industrial Pump,Mechanical,613,717,478.0,2.0,480.0,1,85.5
+2026-03-23,F01,Pune Plant,P003,Steel Bracket,Metal Components,814,1085,465.0,15.0,480.0,1,75.02
+2026-03-07,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,550,575,431.0,19.0,450.0,1,95.65
+2026-03-09,F01,Pune Plant,P006,Sensor Module,Electrical,463,584,438.0,12.0,450.0,1,79.28
+2026-03-04,F02,Nashik Plant,P006,Sensor Module,Electrical,688,882,378.0,42.0,420.0,1,78.0
+2026-01-09,F02,Nashik Plant,P005,Motor Housing,Metal Components,1753,2016,864.0,36.0,900.0,2,86.95
+2026-03-15,F02,Nashik Plant,P003,Steel Bracket,Metal Components,523,544,408.0,12.0,420.0,1,96.14
+2026-03-17,F01,Pune Plant,P005,Motor Housing,Metal Components,451,540,405.0,15.0,420.0,1,83.52
+2026-02-08,F01,Pune Plant,P003,Steel Bracket,Metal Components,1097,1325,935.0,25.0,960.0,2,82.79
+2026-02-21,F01,Pune Plant,P005,Motor Housing,Metal Components,545,696,464.0,16.0,480.0,1,78.3
+2026-02-28,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,964,1100,825.0,105.0,930.0,2,87.64
+2026-02-11,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,1167,1287,910.0,20.0,930.0,2,90.68
+2026-02-25,F03,Aurangabad Plant,P002,Control Panel,Electrical,653,770,385.0,65.0,450.0,1,84.81
+2026-03-17,F01,Pune Plant,P006,Sensor Module,Electrical,570,597,448.0,2.0,450.0,1,95.48
+2026-03-29,F02,Nashik Plant,P003,Steel Bracket,Metal Components,388,525,394.0,56.0,450.0,1,73.9
+2026-02-12,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,1597,1800,900.0,30.0,930.0,2,88.72
+2026-02-05,F01,Pune Plant,P002,Control Panel,Electrical,1103,1297,865.0,35.0,900.0,2,85.04
+2026-03-08,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,477,547,410.0,10.0,420.0,1,87.2
+2026-02-01,F02,Nashik Plant,P006,Sensor Module,Electrical,1006,1024,439.0,11.0,450.0,1,98.24
+2026-01-02,F01,Pune Plant,P002,Control Panel,Electrical,1207,1281,854.0,16.0,870.0,2,94.22
+2026-03-26,F03,Aurangabad Plant,P002,Control Panel,Electrical,1268,1545,932.0,28.0,960.0,2,82.07
+2026-01-05,F02,Nashik Plant,P002,Control Panel,Electrical,599,728,397.0,23.0,420.0,1,82.28
+2026-01-10,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,1142,1405,830.0,40.0,870.0,2,81.28
+2026-03-04,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,470,608,405.0,15.0,420.0,1,77.3
+2026-03-18,F03,Aurangabad Plant,P006,Sensor Module,Electrical,590,708,472.0,8.0,480.0,1,83.33
+2026-02-11,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,1185,1401,838.0,32.0,870.0,2,84.58
+2026-02-05,F02,Nashik Plant,P005,Motor Housing,Metal Components,1002,1187,890.0,40.0,930.0,2,84.41
+2026-02-21,F01,Pune Plant,P006,Sensor Module,Electrical,1439,1630,869.0,31.0,900.0,2,88.28
+2026-03-17,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,574,600,400.0,20.0,420.0,1,95.67
+2026-02-28,F02,Nashik Plant,P002,Control Panel,Electrical,1005,1231,923.0,7.0,930.0,2,81.64
+2026-01-16,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,650,846,423.0,27.0,450.0,1,76.83
+2026-01-11,F01,Pune Plant,P002,Control Panel,Electrical,590,589,442.0,8.0,450.0,1,100.17
+2026-03-04,F02,Nashik Plant,P003,Steel Bracket,Metal Components,521,548,411.0,9.0,420.0,1,95.07
+2026-02-13,F02,Nashik Plant,P006,Sensor Module,Electrical,484,612,459.0,21.0,480.0,1,79.08
+2026-03-21,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,2177,2522,1261.0,119.0,1380.0,3,86.32
+2026-01-01,F01,Pune Plant,P003,Steel Bracket,Metal Components,509,621,466.0,14.0,480.0,1,81.96
+2026-03-06,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,565,612,408.0,12.0,420.0,1,92.32
+2026-03-07,F02,Nashik Plant,P002,Control Panel,Electrical,513,532,399.0,21.0,420.0,1,96.43
+2026-02-15,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,460,553,415.0,35.0,450.0,1,83.18
+2026-03-03,F02,Nashik Plant,P005,Motor Housing,Metal Components,407,531,398.0,22.0,420.0,1,76.65
+2026-02-27,F01,Pune Plant,P003,Steel Bracket,Metal Components,605,662,441.0,9.0,450.0,1,91.39
+2026-01-23,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,558,556,417.0,33.0,450.0,1,100.36
+2026-02-17,F02,Nashik Plant,P003,Steel Bracket,Metal Components,918,1008,432.0,18.0,450.0,1,91.07
+2026-03-04,F03,Aurangabad Plant,P002,Control Panel,Electrical,822,924,462.0,18.0,480.0,1,88.96
+2026-03-07,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,888,1013,434.0,16.0,450.0,1,87.66
+2026-02-23,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,479,597,448.0,2.0,450.0,1,80.23
+2026-01-10,F01,Pune Plant,P005,Motor Housing,Metal Components,595,678,452.0,28.0,480.0,1,87.76
+2026-01-02,F02,Nashik Plant,P006,Sensor Module,Electrical,661,799,436.0,14.0,450.0,1,82.73
+2026-03-30,F03,Aurangabad Plant,P002,Control Panel,Electrical,897,928,464.0,16.0,480.0,1,96.66
+2026-02-20,F01,Pune Plant,P005,Motor Housing,Metal Components,566,690,460.0,20.0,480.0,1,82.03
+2026-03-10,F03,Aurangabad Plant,P002,Control Panel,Electrical,622,714,476.0,4.0,480.0,1,87.11
+2026-01-04,F02,Nashik Plant,P006,Sensor Module,Electrical,633,750,409.0,11.0,420.0,1,84.4
+2026-01-31,F02,Nashik Plant,P003,Steel Bracket,Metal Components,903,943,404.0,16.0,420.0,1,95.76
+2026-03-19,F01,Pune Plant,P003,Steel Bracket,Metal Components,595,626,417.0,33.0,450.0,1,95.05
+2026-03-29,F02,Nashik Plant,P002,Control Panel,Electrical,1640,1798,871.0,29.0,900.0,2,91.21
+2026-02-25,F01,Pune Plant,P003,Steel Bracket,Metal Components,641,632,421.0,29.0,450.0,1,101.42
+2026-03-04,F01,Pune Plant,P003,Steel Bracket,Metal Components,1172,1261,892.0,38.0,930.0,2,92.94
+2026-03-26,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,1721,1969,1218.0,132.0,1350.0,3,87.4
+2026-01-25,F02,Nashik Plant,P006,Sensor Module,Electrical,1112,1083,464.0,16.0,480.0,1,102.68
+2026-03-28,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,617,668,445.0,35.0,480.0,1,92.37
+2026-01-07,F01,Pune Plant,P005,Motor Housing,Metal Components,1139,1206,804.0,36.0,840.0,2,94.44
+2026-01-08,F02,Nashik Plant,P003,Steel Bracket,Metal Components,448,565,424.0,26.0,450.0,1,79.29
+2026-02-14,F03,Aurangabad Plant,P006,Sensor Module,Electrical,618,664,443.0,7.0,450.0,1,93.07
+2026-03-26,F01,Pune Plant,P006,Sensor Module,Electrical,666,694,463.0,17.0,480.0,1,95.97
+2026-01-17,F01,Pune Plant,P002,Control Panel,Electrical,534,637,478.0,2.0,480.0,1,83.83
+2026-03-29,F03,Aurangabad Plant,P006,Sensor Module,Electrical,574,714,476.0,4.0,480.0,1,80.39
+2026-02-13,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,1806,2059,1288.0,62.0,1350.0,3,87.71
+2026-03-20,F02,Nashik Plant,P005,Motor Housing,Metal Components,791,954,409.0,41.0,450.0,1,82.91
+2026-03-30,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,713,840,420.0,30.0,450.0,1,84.88
+2026-02-28,F02,Nashik Plant,P003,Steel Bracket,Metal Components,912,891,382.0,38.0,420.0,1,102.36
+2026-03-23,F03,Aurangabad Plant,P006,Sensor Module,Electrical,464,540,405.0,15.0,420.0,1,85.93
+2026-01-18,F01,Pune Plant,P005,Motor Housing,Metal Components,1503,1639,869.0,61.0,930.0,2,91.7
+2026-01-19,F03,Aurangabad Plant,P002,Control Panel,Electrical,972,1140,855.0,45.0,900.0,2,85.26
+2026-03-10,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,490,539,404.0,16.0,420.0,1,90.91
+2026-02-17,F01,Pune Plant,P005,Motor Housing,Metal Components,586,621,414.0,36.0,450.0,1,94.36
+2026-01-17,F01,Pune Plant,P001,Industrial Pump,Mechanical,1210,1325,936.0,24.0,960.0,2,91.32
+2026-01-27,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,1477,1782,1284.0,36.0,1320.0,3,82.88
+2026-03-09,F01,Pune Plant,P005,Motor Housing,Metal Components,605,615,410.0,10.0,420.0,1,98.37
+2026-02-02,F01,Pune Plant,P006,Sensor Module,Electrical,1590,1799,941.0,19.0,960.0,2,88.38
+2026-02-02,F02,Nashik Plant,P003,Steel Bracket,Metal Components,1070,1306,830.0,40.0,870.0,2,81.93
+2026-03-04,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,1051,1156,867.0,33.0,900.0,2,90.92
+2026-01-06,F01,Pune Plant,P001,Industrial Pump,Mechanical,1149,1330,886.0,14.0,900.0,2,86.39
+2026-03-20,F02,Nashik Plant,P001,Industrial Pump,Mechanical,469,632,474.0,6.0,480.0,1,74.21
+2026-01-19,F01,Pune Plant,P001,Industrial Pump,Mechanical,1063,1186,836.0,34.0,870.0,2,89.63
+2026-01-18,F02,Nashik Plant,P002,Control Panel,Electrical,623,759,414.0,36.0,450.0,1,82.08
+2026-02-18,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,1225,1398,799.0,41.0,840.0,2,87.63
+2026-01-24,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,714,712,475.0,5.0,480.0,1,100.28
+2026-01-24,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,1503,1716,933.0,27.0,960.0,2,87.59
+2026-02-16,F02,Nashik Plant,P003,Steel Bracket,Metal Components,587,803,438.0,12.0,450.0,1,73.1
+2026-03-06,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,976,1038,445.0,35.0,480.0,1,94.03
+2026-03-15,F01,Pune Plant,P001,Industrial Pump,Mechanical,641,676,451.0,29.0,480.0,1,94.82
+2026-02-11,F01,Pune Plant,P001,Industrial Pump,Mechanical,592,620,465.0,15.0,480.0,1,95.48
+2026-02-21,F01,Pune Plant,P001,Industrial Pump,Mechanical,630,664,443.0,7.0,450.0,1,94.88
+2026-01-12,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,940,1104,828.0,72.0,900.0,2,85.14
+2026-03-23,F02,Nashik Plant,P006,Sensor Module,Electrical,523,556,417.0,33.0,450.0,1,94.06
+2026-01-22,F01,Pune Plant,P005,Motor Housing,Metal Components,516,536,402.0,18.0,420.0,1,96.27
+2026-03-07,F03,Aurangabad Plant,P002,Control Panel,Electrical,796,918,459.0,21.0,480.0,1,86.71
+2026-02-22,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,978,1197,898.0,32.0,930.0,2,81.7
+2026-02-04,F03,Aurangabad Plant,P006,Sensor Module,Electrical,545,567,425.0,25.0,450.0,1,96.12
+2026-01-20,F03,Aurangabad Plant,P006,Sensor Module,Electrical,513,533,400.0,20.0,420.0,1,96.25
+2026-03-18,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,550,584,389.0,31.0,420.0,1,94.18
+2026-01-07,F01,Pune Plant,P003,Steel Bracket,Metal Components,1538,1739,913.0,17.0,930.0,2,88.44
+2026-02-15,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,935,1084,813.0,57.0,870.0,2,86.25
+2026-01-24,F02,Nashik Plant,P001,Industrial Pump,Mechanical,920,968,415.0,5.0,420.0,1,95.04
+2026-02-10,F01,Pune Plant,P003,Steel Bracket,Metal Components,862,975,418.0,2.0,420.0,1,88.41
+2026-01-01,F03,Aurangabad Plant,P002,Control Panel,Electrical,685,798,399.0,21.0,420.0,1,85.84
+2026-01-21,F01,Pune Plant,P003,Steel Bracket,Metal Components,1287,1535,803.0,37.0,840.0,2,83.84
+2026-01-26,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,678,750,409.0,11.0,420.0,1,90.4
+2026-03-13,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,520,632,474.0,6.0,480.0,1,82.28
+2026-03-05,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,460,603,402.0,18.0,420.0,1,76.29
+2026-01-13,F01,Pune Plant,P005,Motor Housing,Metal Components,473,606,404.0,16.0,420.0,1,78.05
+2026-01-08,F01,Pune Plant,P001,Industrial Pump,Mechanical,863,1015,435.0,15.0,450.0,1,85.02
+2026-03-13,F01,Pune Plant,P006,Sensor Module,Electrical,590,688,459.0,21.0,480.0,1,85.76
+2026-02-20,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,1836,2120,1316.0,64.0,1380.0,3,86.6
+2026-01-14,F01,Pune Plant,P003,Steel Bracket,Metal Components,959,1185,837.0,33.0,870.0,2,80.93
+2026-03-20,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,1671,2081,1259.0,31.0,1290.0,3,80.3
+2026-02-16,F03,Aurangabad Plant,P006,Sensor Module,Electrical,1440,1436,850.0,50.0,900.0,2,100.28
+2026-03-12,F02,Nashik Plant,P006,Sensor Module,Electrical,1150,1407,893.0,37.0,930.0,2,81.73
+2026-02-06,F03,Aurangabad Plant,P006,Sensor Module,Electrical,523,577,433.0,47.0,480.0,1,90.64
+2026-01-03,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,573,596,447.0,33.0,480.0,1,96.14
+2026-01-08,F03,Aurangabad Plant,P006,Sensor Module,Electrical,660,824,412.0,8.0,420.0,1,80.1
+2026-01-16,F01,Pune Plant,P001,Industrial Pump,Mechanical,533,627,418.0,2.0,420.0,1,85.01
+2026-03-11,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,900,1156,867.0,33.0,900.0,2,77.85
+2026-02-14,F02,Nashik Plant,P002,Control Panel,Electrical,450,544,408.0,12.0,420.0,1,82.72
+2026-03-31,F02,Nashik Plant,P006,Sensor Module,Electrical,577,627,470.0,10.0,480.0,1,92.03
+2026-01-04,F02,Nashik Plant,P003,Steel Bracket,Metal Components,829,1073,460.0,20.0,480.0,1,77.26
+2026-03-24,F03,Aurangabad Plant,P002,Control Panel,Electrical,540,551,413.0,37.0,450.0,1,98.0
+2026-02-15,F03,Aurangabad Plant,P006,Sensor Module,Electrical,733,710,473.0,7.0,480.0,1,103.24
+2026-03-03,F01,Pune Plant,P003,Steel Bracket,Metal Components,647,642,428.0,52.0,480.0,1,100.78
+2026-02-16,F01,Pune Plant,P001,Industrial Pump,Mechanical,954,1126,751.0,89.0,840.0,2,84.72
+2026-01-14,F02,Nashik Plant,P002,Control Panel,Electrical,494,559,419.0,1.0,420.0,1,88.37
+2026-03-01,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,2295,2726,1759.0,71.0,1830.0,4,84.19
+2026-01-03,F03,Aurangabad Plant,P006,Sensor Module,Electrical,520,621,414.0,6.0,420.0,1,83.74
+2026-03-22,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,1240,1496,812.0,28.0,840.0,2,82.89
+2026-01-25,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,1300,1508,870.0,30.0,900.0,2,86.21
+2026-03-07,F02,Nashik Plant,P006,Sensor Module,Electrical,1564,1760,850.0,50.0,900.0,2,88.86
+2026-02-27,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,457,551,413.0,7.0,420.0,1,82.94
+2026-02-03,F02,Nashik Plant,P002,Control Panel,Electrical,892,964,413.0,7.0,420.0,1,92.53
+2026-02-10,F01,Pune Plant,P002,Control Panel,Electrical,445,573,430.0,20.0,450.0,1,77.66
+2026-02-26,F01,Pune Plant,P005,Motor Housing,Metal Components,537,621,466.0,14.0,480.0,1,86.47
+2026-02-14,F02,Nashik Plant,P001,Industrial Pump,Mechanical,597,635,476.0,4.0,480.0,1,94.02
+2026-01-17,F01,Pune Plant,P003,Steel Bracket,Metal Components,1181,1243,829.0,41.0,870.0,2,95.01
+2026-01-16,F03,Aurangabad Plant,P002,Control Panel,Electrical,524,581,436.0,14.0,450.0,1,90.19
+2026-01-23,F02,Nashik Plant,P002,Control Panel,Electrical,594,608,456.0,24.0,480.0,1,97.7
+2026-02-07,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,818,956,478.0,2.0,480.0,1,85.56
+2026-02-02,F02,Nashik Plant,P006,Sensor Module,Electrical,540,568,426.0,24.0,450.0,1,95.07
+2026-02-17,F03,Aurangabad Plant,P002,Control Panel,Electrical,530,662,441.0,9.0,450.0,1,80.06
+2026-01-13,F01,Pune Plant,P001,Industrial Pump,Mechanical,541,604,403.0,17.0,420.0,1,89.57
+2026-03-15,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,619,636,477.0,3.0,480.0,1,97.33
+2026-03-24,F02,Nashik Plant,P001,Industrial Pump,Mechanical,801,1094,469.0,11.0,480.0,1,73.22
+2026-01-12,F01,Pune Plant,P002,Control Panel,Electrical,1275,1605,891.0,39.0,930.0,2,79.44
+2026-02-16,F02,Nashik Plant,P006,Sensor Module,Electrical,1581,1655,895.0,35.0,930.0,2,95.53
+2026-01-11,F01,Pune Plant,P005,Motor Housing,Metal Components,1218,1334,889.0,11.0,900.0,2,91.3
+2026-02-16,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,1791,2023,1257.0,63.0,1320.0,3,88.53
+2026-02-17,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,538,623,467.0,13.0,480.0,1,86.36
+2026-02-19,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,1878,1962,1220.0,70.0,1290.0,3,95.72
+2026-02-14,F01,Pune Plant,P001,Industrial Pump,Mechanical,1729,1827,1316.0,34.0,1350.0,3,94.64
+2026-02-20,F01,Pune Plant,P003,Steel Bracket,Metal Components,540,660,440.0,10.0,450.0,1,81.82
+2026-01-20,F01,Pune Plant,P005,Motor Housing,Metal Components,1193,1283,903.0,27.0,930.0,2,92.99
+2026-03-18,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,501,615,410.0,10.0,420.0,1,81.46
+2026-01-16,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,408,524,393.0,27.0,420.0,1,77.86
+2026-03-23,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,544,557,418.0,2.0,420.0,1,97.67
+2026-01-14,F02,Nashik Plant,P006,Sensor Module,Electrical,1370,1631,903.0,27.0,930.0,2,84.0
+2026-01-27,F02,Nashik Plant,P005,Motor Housing,Metal Components,413,537,403.0,47.0,450.0,1,76.91
+2026-02-10,F02,Nashik Plant,P005,Motor Housing,Metal Components,1084,1226,919.0,11.0,930.0,2,88.42
+2026-02-28,F03,Aurangabad Plant,P005,Motor Housing,Metal Components,1871,2174,1400.0,40.0,1440.0,3,86.06
+2026-01-17,F02,Nashik Plant,P003,Steel Bracket,Metal Components,2414,2373,1422.0,18.0,1440.0,3,101.73
+2026-01-23,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,695,864,471.0,9.0,480.0,1,80.44
+2026-02-05,F01,Pune Plant,P001,Industrial Pump,Mechanical,1185,1263,888.0,12.0,900.0,2,93.82
+2026-02-23,F02,Nashik Plant,P001,Industrial Pump,Mechanical,664,651,355.0,65.0,420.0,1,102.0
+2026-01-23,F01,Pune Plant,P004,Hydraulic Valve,Mechanical,469,624,468.0,12.0,480.0,1,75.16
+2026-03-29,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,566,581,436.0,14.0,450.0,1,97.42
+2026-03-29,F01,Pune Plant,P002,Control Panel,Electrical,830,1013,434.0,16.0,450.0,1,81.93
+2026-02-06,F03,Aurangabad Plant,P002,Control Panel,Electrical,439,571,428.0,22.0,450.0,1,76.88
+2026-02-15,F02,Nashik Plant,P001,Industrial Pump,Mechanical,2005,2004,859.0,41.0,900.0,2,100.05
+2026-01-26,F03,Aurangabad Plant,P002,Control Panel,Electrical,412,545,409.0,11.0,420.0,1,75.6
+2026-03-13,F02,Nashik Plant,P001,Industrial Pump,Mechanical,723,711,388.0,32.0,420.0,1,101.69
+2026-02-18,F02,Nashik Plant,P002,Control Panel,Electrical,1708,1906,915.0,45.0,960.0,2,89.61
+2026-02-11,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,751,874,477.0,3.0,480.0,1,85.93
+2026-01-31,F03,Aurangabad Plant,P004,Hydraulic Valve,Mechanical,551,589,442.0,8.0,450.0,1,93.55
+2026-03-27,F03,Aurangabad Plant,P001,Industrial Pump,Mechanical,825,830,415.0,5.0,420.0,1,99.4
+2026-02-15,F02,Nashik Plant,P004,Hydraulic Valve,Mechanical,517,624,468.0,12.0,480.0,1,82.85
+2026-01-10,F03,Aurangabad Plant,P003,Steel Bracket,Metal Components,733,842,421.0,29.0,450.0,1,87.05
+2026-02-13,F01,Pune Plant,P006,Sensor Module,Electrical,590,658,439.0,11.0,450.0,1,89.67

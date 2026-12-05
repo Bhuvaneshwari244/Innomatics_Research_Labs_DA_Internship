@@ -1,0 +1,33 @@
+version: '1.1'
+source: manufacturing.manufacturing_schema.gold_machine_performance
+dimensions:
+- name: Machine ID
+  expr: machine_id
+- name: Machine
+  expr: machine_name
+- name: Factory
+  expr: factory_name
+- name: Production Line
+  expr: production_line
+- name: Machine Type
+  expr: machine_type
+measures:
+- name: Total Units Produced
+  expr: SUM(total_units_produced)
+- name: Total Ideal Units
+  expr: SUM(total_ideal_units)
+- name: Total Run Minutes
+  expr: SUM(total_run_minutes)
+- name: Total Downtime Minutes
+  expr: SUM(total_downtime_minutes)
+- name: Total Production Runs
+  expr: SUM(total_production_runs)
+- name: Total Machines
+  expr: COUNT(DISTINCT machine_id)
+- name: Machine Performance %
+  expr: MEASURE(`Total Units Produced`) / MEASURE(`Total Ideal Units`)
+  format:
+    type: percentage
+    decimalPlaces:
+      type: exact
+      places: 2.0

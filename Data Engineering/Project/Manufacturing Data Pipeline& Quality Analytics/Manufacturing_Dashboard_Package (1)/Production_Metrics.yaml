@@ -1,0 +1,29 @@
+version: '1.1'
+source: manufacturing.manufacturing_schema.gold_daily_production
+dimensions:
+- name: Production Date
+  expr: production_date
+- name: Factory
+  expr: factory_name
+- name: Product
+  expr: product_name
+- name: Product Category
+  expr: product_category
+measures:
+- name: Total Units Produced
+  expr: SUM(total_units_produced)
+- name: Total Ideal Units
+  expr: SUM(total_ideal_units)
+- name: Total Production Runs
+  expr: SUM(total_production_runs)
+- name: Total Run Minutes
+  expr: SUM(total_run_minutes)
+- name: Total Downtime Minutes
+  expr: SUM(total_downtime_minutes)
+- name: Output vs Ideal %
+  expr: MEASURE(`Total Units Produced`) / MEASURE(`Total Ideal Units`)
+  format:
+    type: percentage
+    decimalPlaces:
+      type: exact
+      places: 2.0

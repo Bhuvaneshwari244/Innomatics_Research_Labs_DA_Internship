@@ -1,0 +1,3144 @@
+{
+  "datasets": [
+    {
+      "name": "production_metrics",
+      "displayName": "Production Metrics",
+      "config": {
+        "version": "1.1",
+        "source": "manufacturing.manufacturing_schema.gold_daily_production",
+        "dimensions": [
+          {
+            "name": "Production Date",
+            "expr": "production_date"
+          },
+          {
+            "name": "Factory",
+            "expr": "factory_name"
+          },
+          {
+            "name": "Product",
+            "expr": "product_name"
+          },
+          {
+            "name": "Product Category",
+            "expr": "product_category"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total Units Produced",
+            "expr": "SUM(total_units_produced)"
+          },
+          {
+            "name": "Total Ideal Units",
+            "expr": "SUM(total_ideal_units)"
+          },
+          {
+            "name": "Total Production Runs",
+            "expr": "SUM(total_production_runs)"
+          },
+          {
+            "name": "Total Run Minutes",
+            "expr": "SUM(total_run_minutes)"
+          },
+          {
+            "name": "Total Downtime Minutes",
+            "expr": "SUM(total_downtime_minutes)"
+          },
+          {
+            "name": "Output vs Ideal %",
+            "expr": "MEASURE(`Total Units Produced`) / MEASURE(`Total Ideal Units`)",
+            "format": {
+              "type": "percentage",
+              "decimalPlaces": {
+                "type": "exact",
+                "places": 2.0
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "machine_metrics",
+      "displayName": "Machine Performance Metrics",
+      "config": {
+        "version": "1.1",
+        "source": "manufacturing.manufacturing_schema.gold_machine_performance",
+        "dimensions": [
+          {
+            "name": "Machine ID",
+            "expr": "machine_id"
+          },
+          {
+            "name": "Machine",
+            "expr": "machine_name"
+          },
+          {
+            "name": "Factory",
+            "expr": "factory_name"
+          },
+          {
+            "name": "Production Line",
+            "expr": "production_line"
+          },
+          {
+            "name": "Machine Type",
+            "expr": "machine_type"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total Units Produced",
+            "expr": "SUM(total_units_produced)"
+          },
+          {
+            "name": "Total Ideal Units",
+            "expr": "SUM(total_ideal_units)"
+          },
+          {
+            "name": "Total Run Minutes",
+            "expr": "SUM(total_run_minutes)"
+          },
+          {
+            "name": "Total Downtime Minutes",
+            "expr": "SUM(total_downtime_minutes)"
+          },
+          {
+            "name": "Total Production Runs",
+            "expr": "SUM(total_production_runs)"
+          },
+          {
+            "name": "Total Machines",
+            "expr": "COUNT(DISTINCT machine_id)"
+          },
+          {
+            "name": "Machine Performance %",
+            "expr": "MEASURE(`Total Units Produced`) / MEASURE(`Total Ideal Units`)",
+            "format": {
+              "type": "percentage",
+              "decimalPlaces": {
+                "type": "exact",
+                "places": 2.0
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "quality_metrics",
+      "displayName": "Quality Metrics",
+      "config": {
+        "version": "1.1",
+        "source": "manufacturing.manufacturing_schema.gold_quality_analysis",
+        "dimensions": [
+          {
+            "name": "Product",
+            "expr": "product_name"
+          },
+          {
+            "name": "Product Category",
+            "expr": "product_category"
+          },
+          {
+            "name": "Defect Type",
+            "expr": "defect_type"
+          },
+          {
+            "name": "Inspection Result",
+            "expr": "inspection_result"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total Inspected Units",
+            "expr": "SUM(total_inspected_units)"
+          },
+          {
+            "name": "Total Defective Units",
+            "expr": "SUM(total_defective_units)"
+          },
+          {
+            "name": "Total Good Units",
+            "expr": "SUM(total_good_units)"
+          },
+          {
+            "name": "Total Inspections",
+            "expr": "SUM(total_inspections)"
+          },
+          {
+            "name": "Defect Rate %",
+            "expr": "MEASURE(`Total Defective Units`) / MEASURE(`Total Inspected Units`)",
+            "format": {
+              "type": "percentage",
+              "decimalPlaces": {
+                "type": "exact",
+                "places": 2.0
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "downtime_metrics",
+      "displayName": "Downtime Metrics",
+      "config": {
+        "version": "1.1",
+        "source": "manufacturing.manufacturing_schema.gold_downtime_analysis",
+        "dimensions": [
+          {
+            "name": "Machine ID",
+            "expr": "machine_id"
+          },
+          {
+            "name": "Machine",
+            "expr": "machine_name"
+          },
+          {
+            "name": "Factory",
+            "expr": "factory_name"
+          },
+          {
+            "name": "Production Line",
+            "expr": "production_line"
+          },
+          {
+            "name": "Downtime Reason",
+            "expr": "downtime_reason"
+          },
+          {
+            "name": "Maintenance Required",
+            "expr": "maintenance_required"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total Downtime Minutes",
+            "expr": "SUM(total_downtime_minutes)"
+          },
+          {
+            "name": "Total Downtime Events",
+            "expr": "SUM(total_downtime_events)"
+          }
+        ]
+      }
+    }
+  ],
+  "pages": [
+    {
+      "name": "production_overview",
+      "displayName": "Production Overview",
+      "layout": [
+        {
+          "widget": {
+            "name": "prod_date_filter",
+            "queries": [
+              {
+                "name": "filter_domain",
+                "query": {
+                  "datasetName": "production_metrics",
+                  "fields": [
+                    {
+                      "name": "Production Date",
+                      "expression": "`Production Date`"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 2,
+              "widgetType": "filter-date-range-picker",
+              "frame": {
+                "title": "Production Date",
+                "showTitle": true
+              },
+              "encodings": {
+                "fields": [
+                  {
+                    "fieldName": "Production Date",
+                    "queryName": "filter_domain",
+                    "displayName": "Production Date"
+                  }
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 3,
+            "height": 2
+          }
+        },
+        {
+          "widget": {
+            "name": "prod_factory_filter",
+            "queries": [
+              {
+                "name": "filter_domain",
+                "query": {
+                  "datasetName": "production_metrics",
+                  "fields": [
+                    {
+                      "name": "Factory",
+                      "expression": "`Factory`"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 2,
+              "widgetType": "filter-multi-select",
+              "frame": {
+                "title": "Factory",
+                "showTitle": true
+              },
+              "encodings": {
+                "fields": [
+                  {
+                    "fieldName": "Factory",
+                    "queryName": "filter_domain",
+                    "displayName": "Factory"
+                  }
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 3,
+            "y": 0,
+            "width": 3,
+            "height": 2
+          }
+        },
+        {
+          "widget": {
+            "name": "prod_category_filter",
+            "queries": [
+              {
+                "name": "filter_domain",
+                "query": {
+                  "datasetName": "production_metrics",
+                  "fields": [
+                    {
+                      "name": "Product Category",
+                      "expression": "`Product Category`"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 2,
+              "widgetType": "filter-multi-select",
+              "frame": {
+                "title": "Product Category",
+                "showTitle": true
+              },
+              "encodings": {
+                "fields": [
+                  {
+                    "fieldName": "Product Category",
+                    "queryName": "filter_domain",
+                    "displayName": "Product Category"
+                  }
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 0,
+            "width": 3,
+            "height": 2
+          }
+        },
+        {
+          "widget": {
+            "name": "kpi_total_units",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "production_metrics",
+                  "fields": [
+                    {
+                      "name": "measure(Total Units Produced)",
+                      "expression": "MEASURE(`Total Units Produced`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Total Units Produced",
+                  "fields": []
+                }
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "measure(Total Units Produced)",
+                  "format": {
+                    "type": "number-plain",
+                    "abbreviation": "compact",
+                    "decimalPlaces": {
+                      "type": "max",
+                      "places": 1
+                    }
+                  },
+                  "displayName": "Total Units Produced"
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            },
+            "specExtensions": {
+              "widgetBackgroundColor": {
+                "light": "#E8F1FA",
+                "dark": "#1D3450"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 2,
+            "width": 3,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "kpi_total_ideal",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "production_metrics",
+                  "fields": [
+                    {
+                      "name": "measure(Total Ideal Units)",
+                      "expression": "MEASURE(`Total Ideal Units`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Total Ideal Units",
+                  "fields": []
+                }
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "measure(Total Ideal Units)",
+                  "format": {
+                    "type": "number-plain",
+                    "abbreviation": "compact",
+                    "decimalPlaces": {
+                      "type": "max",
+                      "places": 1
+                    }
+                  },
+                  "displayName": "Total Ideal Units"
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            },
+            "specExtensions": {
+              "widgetBackgroundColor": {
+                "light": "#E2F4F3",
+                "dark": "#1C3A3B"
+              }
+            }
+          },
+          "position": {
+            "x": 3,
+            "y": 2,
+            "width": 3,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "kpi_output_vs_ideal",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "production_metrics",
+                  "fields": [
+                    {
+                      "name": "measure(Output vs Ideal %)",
+                      "expression": "MEASURE(`Output vs Ideal %`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Output vs Ideal %",
+                  "fields": []
+                }
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "measure(Output vs Ideal %)",
+                  "format": {
+                    "type": "number-percent",
+                    "decimalPlaces": {
+                      "type": "max",
+                      "places": 2
+                    }
+                  },
+                  "displayName": "Output vs Ideal %"
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            },
+            "specExtensions": {
+              "widgetBackgroundColor": {
+                "light": "#E5F4E9",
+                "dark": "#1E3B2B"
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 2,
+            "width": 3,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "kpi_total_runs",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "production_metrics",
+                  "fields": [
+                    {
+                      "name": "measure(Total Production Runs)",
+                      "expression": "MEASURE(`Total Production Runs`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Total Production Runs",
+                  "fields": []
+                }
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "measure(Total Production Runs)",
+                  "format": {
+                    "type": "number-plain",
+                    "abbreviation": "compact",
+                    "decimalPlaces": {
+                      "type": "max",
+                      "places": 1
+                    }
+                  },
+                  "displayName": "Total Production Runs"
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            },
+            "specExtensions": {
+              "widgetBackgroundColor": {
+                "light": "#FBF2DE",
+                "dark": "#3D3320"
+              }
+            }
+          },
+          "position": {
+            "x": 9,
+            "y": 2,
+            "width": 3,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "prod_trend",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "production_metrics",
+                  "fields": [
+                    {
+                      "name": "daily(Production Date)",
+                      "expression": "DATE_TRUNC(\"DAY\", `Production Date`)"
+                    },
+                    {
+                      "name": "measure(Total Units Produced)",
+                      "expression": "MEASURE(`Total Units Produced`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Daily Production Trend",
+                  "fields": []
+                }
+              },
+              "version": 3,
+              "mark": {
+                "colors": [
+                  "#2F6FB2"
+                ]
+              },
+              "widgetType": "line",
+              "encodings": {
+                "x": {
+                  "fieldName": "daily(Production Date)",
+                  "displayName": "Production Date",
+                  "scale": {
+                    "type": "temporal"
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(Total Units Produced)",
+                  "displayName": "Units Produced",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 5,
+            "width": 12,
+            "height": 5
+          }
+        },
+        {
+          "widget": {
+            "name": "prod_by_factory",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "production_metrics",
+                  "fields": [
+                    {
+                      "name": "Factory",
+                      "expression": "`Factory`"
+                    },
+                    {
+                      "name": "measure(Total Units Produced)",
+                      "expression": "MEASURE(`Total Units Produced`)"
+                    }
+                  ],
+                  "disaggregated": false,
+                  "orders": [
+                    {
+                      "direction": "DESC",
+                      "expression": "MEASURE(`Total Units Produced`)"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Factory-wise Production",
+                  "fields": []
+                }
+              },
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "Factory",
+                  "displayName": "Factory",
+                  "scale": {
+                    "type": "categorical",
+                    "categorySize": {
+                      "type": "number-of-categories",
+                      "number": 10
+                    },
+                    "sort": {
+                      "by": "measure-reversed",
+                      "measure": {
+                        "fieldName": "measure(Total Units Produced)"
+                      }
+                    }
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(Total Units Produced)",
+                  "displayName": "Units Produced",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "Factory",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 10,
+            "width": 4,
+            "height": 5
+          }
+        },
+        {
+          "widget": {
+            "name": "prod_by_product",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "production_metrics",
+                  "fields": [
+                    {
+                      "name": "Product",
+                      "expression": "`Product`"
+                    },
+                    {
+                      "name": "measure(Total Units Produced)",
+                      "expression": "MEASURE(`Total Units Produced`)"
+                    }
+                  ],
+                  "disaggregated": false,
+                  "orders": [
+                    {
+                      "direction": "DESC",
+                      "expression": "MEASURE(`Total Units Produced`)"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Product-wise Production",
+                  "fields": []
+                }
+              },
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "Product",
+                  "displayName": "Product",
+                  "scale": {
+                    "type": "categorical",
+                    "categorySize": {
+                      "type": "number-of-categories",
+                      "number": 12
+                    },
+                    "sort": {
+                      "by": "measure-reversed",
+                      "measure": {
+                        "fieldName": "measure(Total Units Produced)"
+                      }
+                    }
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(Total Units Produced)",
+                  "displayName": "Units Produced",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "Product",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 4,
+            "y": 10,
+            "width": 4,
+            "height": 5
+          }
+        },
+        {
+          "widget": {
+            "name": "prod_by_category",
+            "queries": [
+              {
+                "name": "main",
+                "query": {
+                  "datasetName": "production_metrics",
+                  "fields": [
+                    {
+                      "name": "category",
+                      "expression": "`Product Category`"
+                    },
+                    {
+                      "name": "units",
+                      "expression": "MEASURE(`Total Units Produced`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "widgetType": "pie",
+              "frame": {
+                "title": "Production by Product Category",
+                "showTitle": true
+              },
+              "encodings": {
+                "angle": {
+                  "fieldName": "units",
+                  "displayName": "Units Produced",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "category",
+                  "displayName": "Product Category",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main"
+              }
+            }
+          },
+          "position": {
+            "x": 8,
+            "y": 10,
+            "width": 4,
+            "height": 5
+          }
+        },
+        {
+          "widget": {
+            "name": "prod_output_ideal_trend",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "production_metrics",
+                  "fields": [
+                    {
+                      "name": "daily(Production Date)",
+                      "expression": "DATE_TRUNC(\"DAY\", `Production Date`)"
+                    },
+                    {
+                      "name": "measure(Output vs Ideal %)",
+                      "expression": "MEASURE(`Output vs Ideal %`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Output vs Ideal % Trend"
+              },
+              "version": 3,
+              "mark": {
+                "colors": [
+                  "#52A870"
+                ]
+              },
+              "widgetType": "line",
+              "encodings": {
+                "x": {
+                  "fieldName": "daily(Production Date)",
+                  "displayName": "Production Date",
+                  "scale": {
+                    "type": "temporal"
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(Output vs Ideal %)",
+                  "displayName": "Output vs Ideal %",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 15,
+            "width": 8,
+            "height": 5
+          }
+        },
+        {
+          "widget": {
+            "name": "prod_factory_performance",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "production_metrics",
+                  "fields": [
+                    {
+                      "name": "Factory",
+                      "expression": "`Factory`"
+                    },
+                    {
+                      "name": "measure(Output vs Ideal %)",
+                      "expression": "MEASURE(`Output vs Ideal %`)"
+                    }
+                  ],
+                  "disaggregated": false,
+                  "orders": [
+                    {
+                      "direction": "DESC",
+                      "expression": "MEASURE(`Output vs Ideal %`)"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Factory Performance (Output vs Ideal %)"
+              },
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "Factory",
+                  "displayName": "Factory",
+                  "scale": {
+                    "categorySize": {
+                      "number": 10,
+                      "type": "number-of-categories"
+                    },
+                    "type": "categorical",
+                    "sort": {
+                      "by": "measure-reversed",
+                      "measure": {
+                        "fieldName": "measure(Output vs Ideal %)"
+                      }
+                    }
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(Output vs Ideal %)",
+                  "displayName": "Output vs Ideal %",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "Factory",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 8,
+            "y": 15,
+            "width": 4,
+            "height": 5
+          }
+        }
+      ],
+      "pageType": "PAGE_TYPE_CANVAS",
+      "layoutVersion": "GRID_V1"
+    },
+    {
+      "name": "machine_performance_page",
+      "displayName": "Machine Performance",
+      "layout": [
+        {
+          "widget": {
+            "name": "mach_factory_filter",
+            "queries": [
+              {
+                "name": "filter_domain",
+                "query": {
+                  "datasetName": "machine_metrics",
+                  "fields": [
+                    {
+                      "name": "Factory",
+                      "expression": "`Factory`"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 2,
+              "widgetType": "filter-multi-select",
+              "frame": {
+                "title": "Factory",
+                "showTitle": true
+              },
+              "encodings": {
+                "fields": [
+                  {
+                    "fieldName": "Factory",
+                    "queryName": "filter_domain",
+                    "displayName": "Factory"
+                  }
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 3,
+            "height": 2
+          }
+        },
+        {
+          "widget": {
+            "name": "mach_machine_filter",
+            "queries": [
+              {
+                "name": "filter_domain",
+                "query": {
+                  "datasetName": "machine_metrics",
+                  "fields": [
+                    {
+                      "name": "Machine",
+                      "expression": "`Machine`"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 2,
+              "widgetType": "filter-multi-select",
+              "frame": {
+                "title": "Machine",
+                "showTitle": true
+              },
+              "encodings": {
+                "fields": [
+                  {
+                    "fieldName": "Machine",
+                    "queryName": "filter_domain",
+                    "displayName": "Machine"
+                  }
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 3,
+            "y": 0,
+            "width": 3,
+            "height": 2
+          }
+        },
+        {
+          "widget": {
+            "name": "mach_line_filter",
+            "queries": [
+              {
+                "name": "filter_domain",
+                "query": {
+                  "datasetName": "machine_metrics",
+                  "fields": [
+                    {
+                      "name": "Production Line",
+                      "expression": "`Production Line`"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 2,
+              "widgetType": "filter-multi-select",
+              "frame": {
+                "title": "Production Line",
+                "showTitle": true
+              },
+              "encodings": {
+                "fields": [
+                  {
+                    "fieldName": "Production Line",
+                    "queryName": "filter_domain",
+                    "displayName": "Production Line"
+                  }
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 0,
+            "width": 3,
+            "height": 2
+          }
+        },
+        {
+          "widget": {
+            "name": "kpi_total_machines",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "machine_metrics",
+                  "fields": [
+                    {
+                      "name": "measure(Total Machines)",
+                      "expression": "MEASURE(`Total Machines`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Total Machines",
+                  "fields": []
+                }
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "measure(Total Machines)",
+                  "format": {
+                    "type": "number-plain",
+                    "abbreviation": "none",
+                    "decimalPlaces": {
+                      "type": "max",
+                      "places": 0
+                    }
+                  },
+                  "displayName": "Total Machines"
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            },
+            "specExtensions": {
+              "widgetBackgroundColor": {
+                "light": "#EEE9F9",
+                "dark": "#2C2846"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 2,
+            "width": 3,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "kpi_machine_units",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "machine_metrics",
+                  "fields": [
+                    {
+                      "name": "measure(Total Units Produced)",
+                      "expression": "MEASURE(`Total Units Produced`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Total Units Produced",
+                  "fields": []
+                }
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "measure(Total Units Produced)",
+                  "format": {
+                    "type": "number-plain",
+                    "abbreviation": "compact",
+                    "decimalPlaces": {
+                      "type": "max",
+                      "places": 1
+                    }
+                  },
+                  "displayName": "Total Units Produced"
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            },
+            "specExtensions": {
+              "widgetBackgroundColor": {
+                "light": "#E8F1FA",
+                "dark": "#1D3450"
+              }
+            }
+          },
+          "position": {
+            "x": 3,
+            "y": 2,
+            "width": 3,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "kpi_run_minutes",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "machine_metrics",
+                  "fields": [
+                    {
+                      "name": "measure(Total Run Minutes)",
+                      "expression": "MEASURE(`Total Run Minutes`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Total Run Minutes",
+                  "fields": []
+                }
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "measure(Total Run Minutes)",
+                  "format": {
+                    "type": "number-plain",
+                    "abbreviation": "compact",
+                    "decimalPlaces": {
+                      "type": "max",
+                      "places": 1
+                    }
+                  },
+                  "displayName": "Total Run Minutes"
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            },
+            "specExtensions": {
+              "widgetBackgroundColor": {
+                "light": "#E2F4F3",
+                "dark": "#1C3A3B"
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 2,
+            "width": 3,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "kpi_mach_downtime",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "machine_metrics",
+                  "fields": [
+                    {
+                      "name": "measure(Total Downtime Minutes)",
+                      "expression": "MEASURE(`Total Downtime Minutes`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Total Downtime Minutes",
+                  "fields": []
+                }
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "measure(Total Downtime Minutes)",
+                  "format": {
+                    "type": "number-plain",
+                    "abbreviation": "compact",
+                    "decimalPlaces": {
+                      "type": "max",
+                      "places": 1
+                    }
+                  },
+                  "displayName": "Total Downtime Minutes"
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            },
+            "specExtensions": {
+              "widgetBackgroundColor": {
+                "light": "#FBE7EB",
+                "dark": "#3C242C"
+              }
+            }
+          },
+          "position": {
+            "x": 9,
+            "y": 2,
+            "width": 3,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "machine_production",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "machine_metrics",
+                  "fields": [
+                    {
+                      "name": "Machine",
+                      "expression": "`Machine`"
+                    },
+                    {
+                      "name": "measure(Total Units Produced)",
+                      "expression": "MEASURE(`Total Units Produced`)"
+                    }
+                  ],
+                  "disaggregated": false,
+                  "orders": [
+                    {
+                      "direction": "DESC",
+                      "expression": "MEASURE(`Total Units Produced`)"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Machine-wise Production",
+                  "fields": []
+                }
+              },
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "Machine",
+                  "displayName": "Machine",
+                  "scale": {
+                    "type": "categorical",
+                    "categorySize": {
+                      "type": "number-of-categories",
+                      "number": 12
+                    },
+                    "sort": {
+                      "by": "measure-reversed",
+                      "measure": {
+                        "fieldName": "measure(Total Units Produced)"
+                      }
+                    }
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(Total Units Produced)",
+                  "displayName": "Units Produced",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "Machine",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 5,
+            "width": 6,
+            "height": 5
+          }
+        },
+        {
+          "widget": {
+            "name": "machine_performance",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "machine_metrics",
+                  "fields": [
+                    {
+                      "name": "Machine",
+                      "expression": "`Machine`"
+                    },
+                    {
+                      "name": "measure(Machine Performance %)",
+                      "expression": "MEASURE(`Machine Performance %`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Machine Performance %",
+                  "fields": []
+                }
+              },
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "Machine",
+                  "displayName": "Machine",
+                  "scale": {
+                    "type": "categorical",
+                    "categorySize": {
+                      "type": "number-of-categories",
+                      "number": 12
+                    }
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(Machine Performance %)",
+                  "displayName": "Performance (Units / Ideal Units)",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "Machine",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 5,
+            "width": 6,
+            "height": 5
+          }
+        },
+        {
+          "widget": {
+            "name": "line_performance",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "machine_metrics",
+                  "fields": [
+                    {
+                      "name": "Production Line",
+                      "expression": "`Production Line`"
+                    },
+                    {
+                      "name": "measure(Machine Performance %)",
+                      "expression": "MEASURE(`Machine Performance %`)"
+                    }
+                  ],
+                  "disaggregated": false,
+                  "orders": [
+                    {
+                      "direction": "DESC",
+                      "expression": "MEASURE(`Machine Performance %`)"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Production Line Performance",
+                  "fields": []
+                }
+              },
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "Production Line",
+                  "displayName": "Production Line",
+                  "scale": {
+                    "type": "categorical",
+                    "categorySize": {
+                      "type": "number-of-categories",
+                      "number": 10
+                    },
+                    "sort": {
+                      "by": "measure-reversed",
+                      "measure": {
+                        "fieldName": "measure(Machine Performance %)"
+                      }
+                    }
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(Machine Performance %)",
+                  "displayName": "Performance (Units / Ideal Units)",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "Production Line",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 10,
+            "width": 6,
+            "height": 5
+          }
+        },
+        {
+          "widget": {
+            "name": "machine_downtime",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "machine_metrics",
+                  "fields": [
+                    {
+                      "name": "Machine",
+                      "expression": "`Machine`"
+                    },
+                    {
+                      "name": "measure(Total Downtime Minutes)",
+                      "expression": "MEASURE(`Total Downtime Minutes`)"
+                    }
+                  ],
+                  "disaggregated": false,
+                  "orders": [
+                    {
+                      "direction": "DESC",
+                      "expression": "MEASURE(`Total Downtime Minutes`)"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Machine-wise Downtime (Minutes)",
+                  "fields": []
+                }
+              },
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "Machine",
+                  "displayName": "Machine",
+                  "scale": {
+                    "type": "categorical",
+                    "categorySize": {
+                      "type": "number-of-categories",
+                      "number": 12
+                    },
+                    "sort": {
+                      "by": "measure-reversed",
+                      "measure": {
+                        "fieldName": "measure(Total Downtime Minutes)"
+                      }
+                    }
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(Total Downtime Minutes)",
+                  "displayName": "Downtime Minutes",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "Machine",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 10,
+            "width": 6,
+            "height": 5
+          }
+        },
+        {
+          "widget": {
+            "name": "mach_downtime_reasons",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "downtime_metrics",
+                  "fields": [
+                    {
+                      "name": "Downtime Reason",
+                      "expression": "`Downtime Reason`"
+                    },
+                    {
+                      "name": "measure(Total Downtime Minutes)",
+                      "expression": "MEASURE(`Total Downtime Minutes`)"
+                    }
+                  ],
+                  "disaggregated": false,
+                  "orders": [
+                    {
+                      "direction": "DESC",
+                      "expression": "MEASURE(`Total Downtime Minutes`)"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Downtime by Reason (Minutes)"
+              },
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "Downtime Reason",
+                  "displayName": "Downtime Reason",
+                  "scale": {
+                    "categorySize": {
+                      "number": 10,
+                      "type": "number-of-categories"
+                    },
+                    "type": "categorical",
+                    "sort": {
+                      "by": "measure-reversed",
+                      "measure": {
+                        "fieldName": "measure(Total Downtime Minutes)"
+                      }
+                    }
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(Total Downtime Minutes)",
+                  "displayName": "Downtime Minutes",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "Downtime Reason",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 15,
+            "width": 6,
+            "height": 5
+          }
+        },
+        {
+          "widget": {
+            "name": "mach_type_performance",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "machine_metrics",
+                  "fields": [
+                    {
+                      "name": "Machine Type",
+                      "expression": "`Machine Type`"
+                    },
+                    {
+                      "name": "measure(Machine Performance %)",
+                      "expression": "MEASURE(`Machine Performance %`)"
+                    }
+                  ],
+                  "disaggregated": false,
+                  "orders": [
+                    {
+                      "direction": "DESC",
+                      "expression": "MEASURE(`Machine Performance %`)"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Machine Type Performance"
+              },
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "Machine Type",
+                  "displayName": "Machine Type",
+                  "scale": {
+                    "categorySize": {
+                      "number": 10,
+                      "type": "number-of-categories"
+                    },
+                    "type": "categorical",
+                    "sort": {
+                      "by": "measure-reversed",
+                      "measure": {
+                        "fieldName": "measure(Machine Performance %)"
+                      }
+                    }
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(Machine Performance %)",
+                  "displayName": "Performance (Units / Ideal Units)",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "Machine Type",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 15,
+            "width": 6,
+            "height": 5
+          }
+        }
+      ],
+      "pageType": "PAGE_TYPE_CANVAS",
+      "layoutVersion": "GRID_V1"
+    },
+    {
+      "name": "quality_downtime_page",
+      "displayName": "Quality & Downtime",
+      "layout": [
+        {
+          "widget": {
+            "name": "defect_type_filter",
+            "queries": [
+              {
+                "name": "filter_domain",
+                "query": {
+                  "datasetName": "quality_metrics",
+                  "fields": [
+                    {
+                      "name": "Defect Type",
+                      "expression": "`Defect Type`"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 2,
+              "widgetType": "filter-multi-select",
+              "frame": {
+                "title": "Defect Type",
+                "showTitle": true
+              },
+              "encodings": {
+                "fields": [
+                  {
+                    "fieldName": "Defect Type",
+                    "queryName": "filter_domain",
+                    "displayName": "Defect Type"
+                  }
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 3,
+            "height": 2
+          }
+        },
+        {
+          "widget": {
+            "name": "downtime_reason_filter",
+            "queries": [
+              {
+                "name": "filter_domain",
+                "query": {
+                  "datasetName": "downtime_metrics",
+                  "fields": [
+                    {
+                      "name": "Downtime Reason",
+                      "expression": "`Downtime Reason`"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 2,
+              "widgetType": "filter-multi-select",
+              "frame": {
+                "title": "Downtime Reason",
+                "showTitle": true
+              },
+              "encodings": {
+                "fields": [
+                  {
+                    "fieldName": "Downtime Reason",
+                    "queryName": "filter_domain",
+                    "displayName": "Downtime Reason"
+                  }
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 3,
+            "y": 0,
+            "width": 3,
+            "height": 2
+          }
+        },
+        {
+          "widget": {
+            "name": "p3_machine_filter",
+            "queries": [
+              {
+                "name": "filter_domain",
+                "query": {
+                  "datasetName": "downtime_metrics",
+                  "fields": [
+                    {
+                      "name": "Machine",
+                      "expression": "`Machine`"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 2,
+              "widgetType": "filter-multi-select",
+              "frame": {
+                "title": "Machine",
+                "showTitle": true
+              },
+              "encodings": {
+                "fields": [
+                  {
+                    "fieldName": "Machine",
+                    "queryName": "filter_domain",
+                    "displayName": "Machine"
+                  }
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 0,
+            "width": 3,
+            "height": 2
+          }
+        },
+        {
+          "widget": {
+            "name": "p3_factory_filter",
+            "queries": [
+              {
+                "name": "filter_domain",
+                "query": {
+                  "datasetName": "downtime_metrics",
+                  "fields": [
+                    {
+                      "name": "Factory",
+                      "expression": "`Factory`"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 2,
+              "widgetType": "filter-multi-select",
+              "frame": {
+                "title": "Factory",
+                "showTitle": true
+              },
+              "encodings": {
+                "fields": [
+                  {
+                    "fieldName": "Factory",
+                    "queryName": "filter_domain",
+                    "displayName": "Factory"
+                  }
+                ]
+              }
+            }
+          },
+          "position": {
+            "x": 9,
+            "y": 0,
+            "width": 3,
+            "height": 2
+          }
+        },
+        {
+          "widget": {
+            "name": "kpi_inspected",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "quality_metrics",
+                  "fields": [
+                    {
+                      "name": "measure(Total Inspected Units)",
+                      "expression": "MEASURE(`Total Inspected Units`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Total Inspected Units",
+                  "fields": []
+                }
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "measure(Total Inspected Units)",
+                  "format": {
+                    "type": "number-plain",
+                    "abbreviation": "compact",
+                    "decimalPlaces": {
+                      "type": "max",
+                      "places": 1
+                    }
+                  },
+                  "displayName": "Total Inspected Units"
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            },
+            "specExtensions": {
+              "widgetBackgroundColor": {
+                "light": "#E8F1FA",
+                "dark": "#1D3450"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 2,
+            "width": 3,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "kpi_defective",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "quality_metrics",
+                  "fields": [
+                    {
+                      "name": "measure(Total Defective Units)",
+                      "expression": "MEASURE(`Total Defective Units`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Total Defective Units",
+                  "fields": []
+                }
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "measure(Total Defective Units)",
+                  "format": {
+                    "type": "number-plain",
+                    "abbreviation": "compact",
+                    "decimalPlaces": {
+                      "type": "max",
+                      "places": 1
+                    }
+                  },
+                  "displayName": "Total Defective Units"
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            },
+            "specExtensions": {
+              "widgetBackgroundColor": {
+                "light": "#FBE7EB",
+                "dark": "#3C242C"
+              }
+            }
+          },
+          "position": {
+            "x": 3,
+            "y": 2,
+            "width": 3,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "kpi_good",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "quality_metrics",
+                  "fields": [
+                    {
+                      "name": "measure(Total Good Units)",
+                      "expression": "MEASURE(`Total Good Units`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Total Good Units",
+                  "fields": []
+                }
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "measure(Total Good Units)",
+                  "format": {
+                    "type": "number-plain",
+                    "abbreviation": "compact",
+                    "decimalPlaces": {
+                      "type": "max",
+                      "places": 1
+                    }
+                  },
+                  "displayName": "Total Good Units"
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            },
+            "specExtensions": {
+              "widgetBackgroundColor": {
+                "light": "#E5F4E9",
+                "dark": "#1E3B2B"
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 2,
+            "width": 3,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "kpi_defect_rate",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "quality_metrics",
+                  "fields": [
+                    {
+                      "name": "measure(Defect Rate %)",
+                      "expression": "MEASURE(`Defect Rate %`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Defect Rate %",
+                  "fields": []
+                }
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "measure(Defect Rate %)",
+                  "format": {
+                    "type": "number-percent",
+                    "decimalPlaces": {
+                      "type": "max",
+                      "places": 2
+                    }
+                  },
+                  "displayName": "Defect Rate %"
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            },
+            "specExtensions": {
+              "widgetBackgroundColor": {
+                "light": "#FBF2DE",
+                "dark": "#3D3320"
+              }
+            }
+          },
+          "position": {
+            "x": 9,
+            "y": 2,
+            "width": 3,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "defect_distribution",
+            "queries": [
+              {
+                "name": "main",
+                "query": {
+                  "datasetName": "quality_metrics",
+                  "fields": [
+                    {
+                      "name": "defect_type",
+                      "expression": "`Defect Type`"
+                    },
+                    {
+                      "name": "defective",
+                      "expression": "MEASURE(`Total Defective Units`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "widgetType": "pie",
+              "frame": {
+                "title": "Defect Type Distribution",
+                "showTitle": true
+              },
+              "encodings": {
+                "angle": {
+                  "fieldName": "defective",
+                  "displayName": "Defective Units",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "defect_type",
+                  "displayName": "Defect Type",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 5,
+            "width": 3,
+            "height": 5
+          }
+        },
+        {
+          "widget": {
+            "name": "product_defects",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "quality_metrics",
+                  "fields": [
+                    {
+                      "name": "Product",
+                      "expression": "`Product`"
+                    },
+                    {
+                      "name": "measure(Total Defective Units)",
+                      "expression": "MEASURE(`Total Defective Units`)"
+                    }
+                  ],
+                  "disaggregated": false,
+                  "orders": [
+                    {
+                      "direction": "DESC",
+                      "expression": "MEASURE(`Total Defective Units`)"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Product-wise Defective Units",
+                  "fields": []
+                }
+              },
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "Product",
+                  "displayName": "Product",
+                  "scale": {
+                    "type": "categorical",
+                    "categorySize": {
+                      "type": "number-of-categories",
+                      "number": 12
+                    },
+                    "sort": {
+                      "by": "measure-reversed",
+                      "measure": {
+                        "fieldName": "measure(Total Defective Units)"
+                      }
+                    }
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(Total Defective Units)",
+                  "displayName": "Defective Units",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "Product",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 3,
+            "y": 5,
+            "width": 5,
+            "height": 5
+          }
+        },
+        {
+          "widget": {
+            "name": "category_quality",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "quality_metrics",
+                  "fields": [
+                    {
+                      "name": "Product Category",
+                      "expression": "`Product Category`"
+                    },
+                    {
+                      "name": "measure(Defect Rate %)",
+                      "expression": "MEASURE(`Defect Rate %`)"
+                    }
+                  ],
+                  "disaggregated": false,
+                  "orders": [
+                    {
+                      "direction": "DESC",
+                      "expression": "MEASURE(`Defect Rate %`)"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Product Category-wise Quality (Defect Rate)",
+                  "fields": []
+                }
+              },
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "Product Category",
+                  "displayName": "Product Category",
+                  "scale": {
+                    "type": "categorical",
+                    "categorySize": {
+                      "type": "number-of-categories",
+                      "number": 10
+                    },
+                    "sort": {
+                      "by": "measure-reversed",
+                      "measure": {
+                        "fieldName": "measure(Defect Rate %)"
+                      }
+                    }
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(Defect Rate %)",
+                  "displayName": "Defect Rate (Defective / Inspected)",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "Product Category",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 8,
+            "y": 5,
+            "width": 4,
+            "height": 5
+          }
+        },
+        {
+          "widget": {
+            "name": "downtime_by_reason",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "downtime_metrics",
+                  "fields": [
+                    {
+                      "name": "Downtime Reason",
+                      "expression": "`Downtime Reason`"
+                    },
+                    {
+                      "name": "measure(Total Downtime Minutes)",
+                      "expression": "MEASURE(`Total Downtime Minutes`)"
+                    }
+                  ],
+                  "disaggregated": false,
+                  "orders": [
+                    {
+                      "direction": "DESC",
+                      "expression": "MEASURE(`Total Downtime Minutes`)"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Downtime by Reason (Minutes)",
+                  "fields": []
+                }
+              },
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "Downtime Reason",
+                  "displayName": "Downtime Reason",
+                  "scale": {
+                    "type": "categorical",
+                    "categorySize": {
+                      "type": "number-of-categories",
+                      "number": 10
+                    },
+                    "sort": {
+                      "by": "measure-reversed",
+                      "measure": {
+                        "fieldName": "measure(Total Downtime Minutes)"
+                      }
+                    }
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(Total Downtime Minutes)",
+                  "displayName": "Downtime Minutes",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "Downtime Reason",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 10,
+            "width": 4,
+            "height": 5
+          }
+        },
+        {
+          "widget": {
+            "name": "machine_downtime_p3",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "downtime_metrics",
+                  "fields": [
+                    {
+                      "name": "Machine",
+                      "expression": "`Machine`"
+                    },
+                    {
+                      "name": "measure(Total Downtime Minutes)",
+                      "expression": "MEASURE(`Total Downtime Minutes`)"
+                    }
+                  ],
+                  "disaggregated": false,
+                  "orders": [
+                    {
+                      "direction": "DESC",
+                      "expression": "MEASURE(`Total Downtime Minutes`)"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": {
+                  "value": "Machine-wise Downtime (Minutes)",
+                  "fields": []
+                }
+              },
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "Machine",
+                  "displayName": "Machine",
+                  "scale": {
+                    "type": "categorical",
+                    "categorySize": {
+                      "type": "number-of-categories",
+                      "number": 12
+                    },
+                    "sort": {
+                      "by": "measure-reversed",
+                      "measure": {
+                        "fieldName": "measure(Total Downtime Minutes)"
+                      }
+                    }
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(Total Downtime Minutes)",
+                  "displayName": "Downtime Minutes",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "Machine",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 4,
+            "y": 10,
+            "width": 5,
+            "height": 5
+          }
+        },
+        {
+          "widget": {
+            "name": "maintenance_analysis",
+            "queries": [
+              {
+                "name": "main",
+                "query": {
+                  "datasetName": "downtime_metrics",
+                  "fields": [
+                    {
+                      "name": "maintenance",
+                      "expression": "`Maintenance Required`"
+                    },
+                    {
+                      "name": "down_min",
+                      "expression": "MEASURE(`Total Downtime Minutes`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "version": 3,
+              "widgetType": "pie",
+              "frame": {
+                "title": "Maintenance Required Analysis",
+                "showTitle": true
+              },
+              "encodings": {
+                "angle": {
+                  "fieldName": "down_min",
+                  "displayName": "Downtime Minutes",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "maintenance",
+                  "displayName": "Maintenance Required",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main"
+              }
+            }
+          },
+          "position": {
+            "x": 9,
+            "y": 10,
+            "width": 3,
+            "height": 5
+          }
+        },
+        {
+          "widget": {
+            "name": "qual_product_defect_rate",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "quality_metrics",
+                  "fields": [
+                    {
+                      "name": "Product",
+                      "expression": "`Product`"
+                    },
+                    {
+                      "name": "measure(Defect Rate %)",
+                      "expression": "MEASURE(`Defect Rate %`)"
+                    }
+                  ],
+                  "disaggregated": false,
+                  "orders": [
+                    {
+                      "direction": "DESC",
+                      "expression": "MEASURE(`Defect Rate %`)"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Defect Rate by Product"
+              },
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "Product",
+                  "displayName": "Product",
+                  "scale": {
+                    "categorySize": {
+                      "number": 12,
+                      "type": "number-of-categories"
+                    },
+                    "type": "categorical",
+                    "sort": {
+                      "by": "measure-reversed",
+                      "measure": {
+                        "fieldName": "measure(Defect Rate %)"
+                      }
+                    }
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(Defect Rate %)",
+                  "displayName": "Defect Rate (Defective / Inspected)",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "Product",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 15,
+            "width": 6,
+            "height": 5
+          }
+        },
+        {
+          "widget": {
+            "name": "qual_line_downtime",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "downtime_metrics",
+                  "fields": [
+                    {
+                      "name": "Production Line",
+                      "expression": "`Production Line`"
+                    },
+                    {
+                      "name": "measure(Total Downtime Minutes)",
+                      "expression": "MEASURE(`Total Downtime Minutes`)"
+                    }
+                  ],
+                  "disaggregated": false,
+                  "orders": [
+                    {
+                      "direction": "DESC",
+                      "expression": "MEASURE(`Total Downtime Minutes`)"
+                    }
+                  ]
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "title": "Downtime by Production Line (Minutes)"
+              },
+              "version": 3,
+              "widgetType": "bar",
+              "encodings": {
+                "x": {
+                  "fieldName": "Production Line",
+                  "displayName": "Production Line",
+                  "scale": {
+                    "categorySize": {
+                      "number": 10,
+                      "type": "number-of-categories"
+                    },
+                    "type": "categorical",
+                    "sort": {
+                      "by": "measure-reversed",
+                      "measure": {
+                        "fieldName": "measure(Total Downtime Minutes)"
+                      }
+                    }
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(Total Downtime Minutes)",
+                  "displayName": "Downtime Minutes",
+                  "scale": {
+                    "type": "quantitative"
+                  }
+                },
+                "color": {
+                  "fieldName": "Production Line",
+                  "scale": {
+                    "type": "categorical"
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 6,
+            "y": 15,
+            "width": 6,
+            "height": 5
+          }
+        }
+      ],
+      "pageType": "PAGE_TYPE_CANVAS",
+      "layoutVersion": "GRID_V1"
+    }
+  ],
+  "uiSettings": {
+    "theme": {
+      "canvasBackgroundColor": {
+        "light": "#F5F7FA",
+        "dark": "#1B1F24"
+      },
+      "widgetBackgroundColor": {
+        "light": "#FFFFFF",
+        "dark": "#22272E"
+      },
+      "widgetBorderColor": {
+        "light": "#DCE6F0",
+        "dark": "#30363D"
+      },
+      "selectionColor": {
+        "light": "#2272B4",
+        "dark": "#4DA3E8"
+      },
+      "visualizationColors": [
+        "#2F6FB2",
+        "#E8743B",
+        "#52A870",
+        "#C85070",
+        "#C89930",
+        "#8E6BC8",
+        "#4FA3A5",
+        "#B0413E",
+        "#6B8E23",
+        "#7B68A8",
+        "#2E7D5B",
+        "#D9729E"
+      ],
+      "widgetHeaderAlignment": "ALIGNMENT_UNSPECIFIED",
+      "widgetCornerRadius": 8,
+      "fontSettings": {
+        "base": {
+          "fontFamily": "Arial",
+          "fontColor": {
+            "light": "#1F354B",
+            "dark": "#E6EDF3"
+          }
+        }
+      },
+      "visualizationColorMappings": [
+        {
+          "value": "Pune Plant",
+          "color": "#2F6FB2"
+        },
+        {
+          "value": "Nashik Plant",
+          "color": "#E8743B"
+        },
+        {
+          "value": "Aurangabad Plant",
+          "color": "#52A870"
+        },
+        {
+          "value": "Industrial Pump",
+          "color": "#2F6FB2"
+        },
+        {
+          "value": "Hydraulic Valve",
+          "color": "#E8743B"
+        },
+        {
+          "value": "Motor Housing",
+          "color": "#52A870"
+        },
+        {
+          "value": "Steel Bracket",
+          "color": "#C85070"
+        },
+        {
+          "value": "Sensor Module",
+          "color": "#C89930"
+        },
+        {
+          "value": "Control Panel",
+          "color": "#8E6BC8"
+        },
+        {
+          "value": "Mechanical",
+          "color": "#C85070"
+        },
+        {
+          "value": "Electrical",
+          "color": "#C89930"
+        },
+        {
+          "value": "Metal Components",
+          "color": "#8E6BC8"
+        },
+        {
+          "value": "CNC",
+          "color": "#2F6FB2"
+        },
+        {
+          "value": "Assembly",
+          "color": "#E8743B"
+        },
+        {
+          "value": "Packaging",
+          "color": "#52A870"
+        },
+        {
+          "value": "Molding",
+          "color": "#C85070"
+        },
+        {
+          "value": "Cnc-01",
+          "color": "#2F6FB2"
+        },
+        {
+          "value": "Cnc-05",
+          "color": "#E8743B"
+        },
+        {
+          "value": "Cnc-09",
+          "color": "#52A870"
+        },
+        {
+          "value": "Assembly-02",
+          "color": "#C85070"
+        },
+        {
+          "value": "Assembly-06",
+          "color": "#C89930"
+        },
+        {
+          "value": "Assembly-10",
+          "color": "#8E6BC8"
+        },
+        {
+          "value": "Packaging-03",
+          "color": "#4FA3A5"
+        },
+        {
+          "value": "Packaging-07",
+          "color": "#B0413E"
+        },
+        {
+          "value": "Packaging-11",
+          "color": "#6B8E23"
+        },
+        {
+          "value": "Molding-04",
+          "color": "#7B68A8"
+        },
+        {
+          "value": "Molding-08",
+          "color": "#2E7D5B"
+        },
+        {
+          "value": "Molding-12",
+          "color": "#D9729E"
+        },
+        {
+          "value": "LINE-01",
+          "color": "#2F6FB2"
+        },
+        {
+          "value": "LINE-02",
+          "color": "#E8743B"
+        },
+        {
+          "value": "LINE-03",
+          "color": "#52A870"
+        },
+        {
+          "value": "LINE-04",
+          "color": "#C85070"
+        },
+        {
+          "value": "LINE-05",
+          "color": "#C89930"
+        },
+        {
+          "value": "LINE-06",
+          "color": "#8E6BC8"
+        },
+        {
+          "value": "Material Defect",
+          "color": "#2F6FB2"
+        },
+        {
+          "value": "Dimensional Defect",
+          "color": "#E8743B"
+        },
+        {
+          "value": "Assembly Defect",
+          "color": "#52A870"
+        },
+        {
+          "value": "Surface Defect",
+          "color": "#C85070"
+        },
+        {
+          "value": "Electrical Defect",
+          "color": "#C89930"
+        },
+        {
+          "value": "No Defect",
+          "color": "#8E6BC8"
+        },
+        {
+          "value": "Electrical Fault",
+          "color": "#2F6FB2"
+        },
+        {
+          "value": "Mechanical Failure",
+          "color": "#E8743B"
+        },
+        {
+          "value": "Operator Delay",
+          "color": "#52A870"
+        },
+        {
+          "value": "Tool Change",
+          "color": "#C85070"
+        },
+        {
+          "value": "Preventive Maintenance",
+          "color": "#C89930"
+        },
+        {
+          "value": "Material Shortage",
+          "color": "#8E6BC8"
+        },
+        {
+          "value": "true",
+          "color": "#B0413E"
+        },
+        {
+          "value": "false",
+          "color": "#52A870"
+        }
+      ]
+    },
+    "applyModeEnabled": false
+  }
+}

@@ -1,0 +1,20 @@
+version: '1.1'
+source: manufacturing.manufacturing_schema.gold_downtime_analysis
+dimensions:
+- name: Machine ID
+  expr: machine_id
+- name: Machine
+  expr: machine_name
+- name: Factory
+  expr: factory_name
+- name: Production Line
+  expr: production_line
+- name: Downtime Reason
+  expr: downtime_reason
+- name: Maintenance Required
+  expr: maintenance_required
+measures:
+- name: Total Downtime Minutes
+  expr: SUM(total_downtime_minutes)
+- name: Total Downtime Events
+  expr: SUM(total_downtime_events)

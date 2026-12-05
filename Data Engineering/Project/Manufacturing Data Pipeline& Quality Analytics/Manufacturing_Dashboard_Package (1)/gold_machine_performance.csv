@@ -1,0 +1,13 @@
+machine_id,machine_name,factory_name,production_line,machine_type,total_units_produced,total_ideal_units,total_run_minutes,total_downtime_minutes,total_production_runs,machine_performance_percentage
+M012,Molding-12,Aurangabad Plant,LINE-06,Molding,40752,45729,34299.0,1611.0,80,89.12
+M001,Cnc-01,Pune Plant,LINE-01,CNC,37881,43351,32512.0,1358.0,75,87.38
+M007,Packaging-07,Nashik Plant,LINE-04,Packaging,41638,47565,35675.0,1435.0,83,87.54
+M006,Assembly-06,Nashik Plant,LINE-03,Assembly,86833,97495,41784.0,1716.0,97,89.06
+M010,Assembly-10,Aurangabad Plant,LINE-05,Assembly,51385,59026,39353.0,1777.0,91,87.05
+M005,Cnc-05,Nashik Plant,LINE-03,CNC,40860,47090,35318.0,1312.0,81,86.77
+M002,Assembly-02,Pune Plant,LINE-01,Assembly,73541,84023,36012.0,1548.0,83,87.52
+M008,Molding-08,Nashik Plant,LINE-04,Molding,52330,59202,32291.0,1369.0,75,88.39
+M011,Packaging-11,Aurangabad Plant,LINE-06,Packaging,73010,83870,41935.0,1835.0,97,87.05
+M004,Molding-04,Pune Plant,LINE-02,Molding,49340,55110,36742.0,1478.0,85,89.53
+M003,Packaging-03,Pune Plant,LINE-02,Packaging,44024,49960,33308.0,1282.0,77,88.12
+M009,Cnc-09,Aurangabad Plant,LINE-05,CNC,38331,43606,32704.0,1376.0,76,87.9

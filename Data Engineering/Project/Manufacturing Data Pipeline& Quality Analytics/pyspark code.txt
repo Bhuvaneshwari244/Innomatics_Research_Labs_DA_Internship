@@ -1,0 +1,385 @@
+from pyspark import pipelines as dp
+from pyspark.sql import functions as F
+from pyspark.sql.window import Window
+
+@dp.materialized_view(name="gold_daily_production")
+def gold_daily_production():
+
+    production = dp.read("silver_production")
+
+    machines = dp.read("silver_machines")
+
+
+    df = production.join(
+        machines.select(
+            "machine_id",
+            "factory_id",
+            "factory_name"
+        ),
+        on="machine_id",
+        how="left"
+    )
+
+
+    result = (
+        df
+        .groupBy(
+            "production_date",
+            "factory_id",
+            "factory_name",
+            "product_id",
+            "product_name",
+            "product_category"
+        )
+        .agg(
+            F.sum("units_produced").alias("total_units_produced"),
+            F.sum("ideal_units").alias("total_ideal_units"),
+            F.sum("run_minutes").alias("total_run_minutes"),
+            F.sum("downtime_minutes").alias("total_downtime_minutes"),
+            F.sum("planned_minutes").alias("total_planned_minutes"),
+            F.count("production_id").alias("total_production_runs")
+        )
+        .withColumn(
+            "output_vs_ideal_percentage",
+            F.when(
+                F.col("total_ideal_units") > 0,
+                F.round(
+                    F.col("total_units_produced") /
+                    F.col("total_ideal_units") * 100,
+                    2
+                )
+            ).otherwise(0)
+        )
+    )
+
+
+    return result
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+from pyspark import pipelines as dp
+
+
+from pyspark.sql import functions as F
+from pyspark.sql.window import Window
+
+
+@dp.materialized_view(name="gold_machine_performance")
+def gold_machine_performance():
+
+
+    production = dp.read("silver_production")
+
+
+    machines = dp.read("silver_machines")
+
+
+    df = production.join(
+        machines,
+        on="machine_id",
+        how="left"
+    )
+
+
+    result = (
+        df
+        .groupBy(
+            "machine_id",
+            "machine_name",
+            "factory_name",
+            "production_line",
+            "machine_type"
+        )
+        .agg(
+            F.sum("units_produced").alias("total_units_produced"),
+            F.sum("ideal_units").alias("total_ideal_units"),
+            F.sum("run_minutes").alias("total_run_minutes"),
+            F.sum("downtime_minutes").alias("total_downtime_minutes"),
+            F.count("production_id").alias("total_production_runs")
+        )
+        .withColumn(
+            "machine_performance_percentage",
+            F.when(
+                F.col("total_ideal_units") > 0,
+                F.round(
+                    F.col("total_units_produced") /
+                    F.col("total_ideal_units") * 100,
+                    2
+                )
+            ).otherwise(0)
+        )
+    )
+
+
+    return result
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Gold Quality Analysis:
+
+from pyspark import pipelines as dp
+from pyspark.sql import functions as F
+from pyspark.sql.window import Window
+
+@dp.materialized_view(name="gold_quality_analysis")
+def gold_quality_analysis():
+
+    quality = dp.read("silver_quality_inspections")
+    production = dp.read("silver_production")
+
+    df = quality.join(
+        production.select(
+            "production_id",
+            "product_id",
+            "product_name",
+            "product_category"
+        ),
+        on="production_id",
+        how="left"
+    )
+
+
+    result = (
+        df
+        .groupBy(
+            "product_id",
+            "product_name",
+            "product_category",
+            "defect_type",
+            "inspection_result"
+        )
+        .agg(
+            F.sum("inspected_units").alias("total_inspected_units"),
+            F.sum("defective_units").alias("total_defective_units"),
+            F.sum("good_units").alias("total_good_units"),
+            F.count("inspection_id").alias("total_inspections")
+        )
+        .withColumn(
+            "defect_rate_percentage",
+            F.when(
+                F.col("total_inspected_units") > 0,
+                F.round(
+                    F.col("total_defective_units") /
+                    F.col("total_inspected_units") * 100,
+                    2
+                )
+            ).otherwise(0)
+        )
+    )
+
+
+    return result
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Gold Downtime Anlysis: 
+
+from pyspark import pipelines as dp
+
+
+from pyspark.sql import functions as F
+from pyspark.sql.window import Window
+
+
+@dp.materialized_view(name="gold_downtime_analysis")
+def gold_downtime_analysis():
+
+
+    downtime = dp.read("silver_machine_downtime")
+
+
+    machines = dp.read("silver_machines")
+
+
+    df = downtime.join(
+        machines.select(
+            "machine_id",
+            "machine_name",
+            "factory_name",
+            "production_line"
+        ),
+        on="machine_id",
+        how="left"
+    )
+
+
+    result = (
+        df
+        .groupBy(
+            "machine_id",
+            "machine_name",
+            "factory_name",
+            "production_line",
+            "downtime_reason",
+            "maintenance_required"
+        )
+        .agg(
+            F.sum("downtime_minutes").alias("total_downtime_minutes"),
+            F.count("downtime_id").alias("total_downtime_events")
+        )
+    )
+    return result
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Prompt for Dashboard: 
+
+**Prompt:**
+Create a professional **Manufacturing Production & Quality Analytics Dashboard** using Databricks AI/BI Dashboard.
+
+Build a **3-page interactive dashboard** with a clean, modern layout, appropriate KPI cards, charts, and business insights.
+
+### Page 1: Production Overview
+**KPIs:**
+- Total Units Produced
+- Total Ideal Units
+- Output vs Ideal %
+- Total Production Runs
+
+**Charts:**
+- Daily Production Trend
+- Factory-wise Production
+- Product-wise Production
+- Product Category-wise Production
+
+**Dataset:** `manufacturing.default.gold_daily_production`
+
+### Page 2: Machine Performance
+**KPIs:**
+- Total Machines
+- Total Units Produced
+- Total Run Minutes
+- Total Downtime Minutes
+
+**Charts:**
+- Machine-wise Production
+- Machine Performance %
+- Production Line Performance
+- Machine-wise Downtime
+
+**Dataset:** `manufacturing.default.gold_machine_performance`
+
+### Page 3: Quality & Downtime Analysis
+**KPIs:**
+- Total Inspected Units
+- Total Defective Units
+- Total Good Units
+- Defect Rate %
+
+**Charts:**
+- Defects by Product
+- Defect Type Distribution
+- Downtime by Reason
+- Machine-wise Downtime
+
+**Datasets:**
+- Quality: `manufacturing.default.gold_quality_analysis`
+- Downtime: `manufacturing.default.gold_downtime_analysis`
+
+### Dashboard Filters
+Add relevant filters wherever supported by the dataset:
+- Production Date
+- Factory
+- Product Category
+- Machine
+- Production Line
+- Defect Type
+- Downtime Reason
+
+Ensure filters are applied only to datasets containing the corresponding columns. Do not assume filters automatically work across unrelated datasets.
+
+Use appropriate aggregations, meaningful chart types, readable labels, consistent formatting, and avoid duplicate or misleading KPIs. The dashboard should provide actionable insights into production efficiency, machine utilization, quality performance, and downtime.
+
+
+
+
+
+
+
+
