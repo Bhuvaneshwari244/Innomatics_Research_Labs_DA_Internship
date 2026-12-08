@@ -12,7 +12,7 @@
 
 </p>
  
-## 🟦 1. About This Repository
+## 🟦 1. About This Repository 
 
 Welcome to my **Data Analytics & Data Engineering Portfolio**, a collection of programming assignments, analytical exercises, technical implementations, and practical projects completed during my training at **Innomatics Research Labs**.
 
